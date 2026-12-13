@@ -2,17 +2,28 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/banner-light.svg" />
-  <img width="100%" alt="김광빈" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/banner-dark.svg" />
+  <img width="100%" alt="김광빈, 로봇 학습과 Sim-to-Real" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/banner-dark.svg" />
 </picture>
+
+<sub>Robot learning (imitation learning on low-cost arms, Isaac Sim digital twins, sim-to-real checked on real hardware) and defense AI (counter-UAS vision on thermal/visible video, UAV/UGV sensor-spoofing detection). Results are tagged REAL / SIM / DATASET.</sub>
 </div>
 
 <br>
 
 **AI 네이티브 인재가 로봇으로 현장 문제를 풉니다.**
 
+김광빈 · 한성대학교 컴퓨터공학부(2027년 8월 졸업 예정) · **지원 분야: 로봇 학습, 방산·감시 AI**
+
+| 분야 | 대표 결과 | 검증 |
+|---|---|---|
+| **로봇 학습** | [PlugBot](#plugbot): SO-101 팔이 흔들리는 갑판에서 실물로 꽂기. 사람 시범으로 배워 20/20, 시뮬레이터 화면만으로 배워 19/20 | ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
+| **Sim-to-Real** | [카메라 자율주행](#track) (팀 과제): 실차 커브 이탈 원인 진단 (시뮬레이터에서는 10/10 완주). 고친 모델의 실차 기록은 없음 | ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
+| **방산·감시 AI** | [대드론 감시 비전](#cuas): 열화상·가시광 650클립 4종 구분, 균형정확도 0.778 → 0.840 (정답 궤적 기준, 실제 검출기 트랙은 미확인) | ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) |
+| | [UAV·UGV 센서 변조 탐지](#haegeum): ROS2 모듈, 공격 에이전트로 검증, 합성 데이터 | ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) |
+
 로봇으로 아래 문제를 해결합니다.
 
-[![선박 충전 로봇](https://img.shields.io/badge/%EC%84%A0%EB%B0%95_%EC%B6%A9%EC%A0%84_%EB%A1%9C%EB%B4%87-PlugBot-2a302c?style=for-the-badge&labelColor=161b18)](https://gawbi.github.io/lab/#mod-plugbot) ![건설 용접 로봇](https://img.shields.io/badge/%EA%B1%B4%EC%84%A4_%EC%9A%A9%EC%A0%91_%EB%A1%9C%EB%B4%87-%EB%B9%84%EA%B3%B5%EA%B0%9C-2a302c?style=for-the-badge&labelColor=161b18) [![자율주행 로봇카](https://img.shields.io/badge/%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89_%EB%A1%9C%EB%B4%87%EC%B9%B4-Sim--to--Real-2a302c?style=for-the-badge&labelColor=161b18)](https://github.com/gawbi/track-digital-twin/tree/feat/isaac-sim-rtx5070) [![2족보행 휴머노이드](https://img.shields.io/badge/2%EC%A1%B1%EB%B3%B4%ED%96%89_%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C-%EC%83%81%EC%83%81%EB%B6%80%EA%B8%B0-2a302c?style=for-the-badge&labelColor=161b18)](https://gawbi.github.io/lab/#mod-bugi)
+[![선박 충전 로봇](https://img.shields.io/badge/%EC%84%A0%EB%B0%95_%EC%B6%A9%EC%A0%84_%EB%A1%9C%EB%B4%87-PlugBot-2a302c?style=for-the-badge&labelColor=161b18)](https://github.com/gawbi/plugbot) ![건설 용접 로봇](https://img.shields.io/badge/%EA%B1%B4%EC%84%A4_%EC%9A%A9%EC%A0%91_%EB%A1%9C%EB%B4%87-%EB%B9%84%EA%B3%B5%EA%B0%9C-2a302c?style=for-the-badge&labelColor=161b18) [![자율주행 로봇카](https://img.shields.io/badge/%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89_%EB%A1%9C%EB%B4%87%EC%B9%B4-Sim--to--Real-2a302c?style=for-the-badge&labelColor=161b18)](https://github.com/gawbi/track-digital-twin) [![2족보행 휴머노이드](https://img.shields.io/badge/2%EC%A1%B1%EB%B3%B4%ED%96%89_%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C-%EC%83%81%EC%83%81%EB%B6%80%EA%B8%B0-2a302c?style=for-the-badge&labelColor=161b18)](https://gawbi.github.io/lab/#mod-bugi)
 
 시간의 한계는 AI로 돌파하고, 기술의 한계는 직접 들이받아 뚫어냅니다.
 
@@ -20,32 +31,114 @@
 
 <br>
 
-'로컬 미니멈(Local Minimum)에 빠진 건 아닌지', '보상 해킹(Reward Hacking)이 발생한 건 아닌지' AI의 결과물을 누구보다 날카롭게 의심합니다. 그래서 아래 숫자마다 시뮬레이션인지 실차인지, 어디까지 확인했는지 같이 적었습니다.
+### 수상
 
-### 카메라 자율주행 Sim-to-Real
-
-[track-digital-twin](https://github.com/gawbi/track-digital-twin/tree/feat/isaac-sim-rtx5070)
-
-수업용 자율주행 트랙을 Isaac Sim 5.1에 옮겨 놓고, 카메라 영상만 보고 운전하는 CNN을 학습해 Raspberry Pi 5 차량에서 돌리고 있습니다.
-시뮬레이터에서는 10번 모두 완주한 모델이 실제 트랙에서는 커브 4곳에서 전부 벗어났고, 그 차이가 어디서 오는지 찾는 중입니다.
-
-지금까지 찾은 원인은 이렇습니다.
-
-- 실차가 벗어난 곳은 모두 조명이 매트에 반사되는 모서리였습니다. 같은 모델에 반사와 밝기 변화를 주면 시뮬레이터에서도 5번 모두 1m 안에서 이탈했습니다.
-- 시뮬레이터의 바퀴는 제자리 회전을 명령의 3~9%밖에 재현하지 못했습니다. 실차에서 잰 회전 효율(0.43)로 스키드 조향 모델을 다시 만들었습니다.
-- 전체 조향 오차는 세 모델 모두 0.17 정도로 비슷했는데, 커브만 따로 보니 꺾는 양이 사람 운전의 절반도 안 됐습니다. 그래서 평가를 직선과 커브로 나눴습니다.
-
-합성 데이터만, 실제 데이터만, 합성 후 실제로 미세조정한 모델 세 가지를 같은 차로 비교했고, 지금은 반사 조건을 넣은 데이터로 다시 학습하고 있습니다.
+- **2026.11** 동남권 멀티도메인 모빌리티 비즈니스 해커톤 **본선 우수상(공동 2위, 107팀)**, 부산테크노파크원장상 · [PlugBot](#plugbot), 팀장
+- **2026.12** 교육부 매치업 심화과정 경진대회 로봇 분야 **2관왕**(포스터 최우수상, 실무보고서 우수상) · [카메라 자율주행](#track), 팀 과제 · [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
+- **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전 · [Voice Factory](#private), 비공개
+- **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위) · [큐웬 로봇](#private), 비공개
 
 <br>
 
-### 휴머노이드 보행 강화학습
+'로컬 미니멈(Local Minimum)에 빠진 건 아닌지', '보상 해킹(Reward Hacking)이 발생한 건 아닌지' AI의 결과물을 누구보다 날카롭게 의심합니다. 그래서 아래 숫자마다 시뮬레이션인지 실차인지, 어디까지 확인했는지 같이 적었습니다.
+
+![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) 실물 로봇 &nbsp; ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) 시뮬레이션 &nbsp; ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) 데이터셋 평가
+
+<br>
+
+<a name="plugbot"></a>
+
+### PlugBot: 흔들리는 배에 혼자 충전 플러그 꽂기 ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
+
+[plugbot](https://github.com/gawbi/plugbot) · [웹페이지](https://gawbi.github.io/plugbot/) · 4인 팀 Land2Sea 팀장, 소프트웨어 전체 담당
+
+<div align="center">
+<a href="https://github.com/gawbi/plugbot"><img width="100%" alt="왼쪽은 사람 시범으로, 가운데는 시뮬레이터 화면만으로 배운 실물 SO-101이 흔들리는 소켓에 꽂는 장면. 오른쪽은 같은 동작을 Isaac Sim의 UR10e로 옮긴 시각화" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/plugbot-hero.gif" /></a>
+</div>
+
+배는 부두에 묶여 있어도 파도 때문에 계속 움직여서, 육상전원 케이블은 아직 사람이 직접 연결합니다. 값싼 SO-101 로봇팔에 사람이 원격조종으로 시범을 보여 ACT 정책을 학습시켰고, 같은 시범을 Isaac Sim 디지털 트윈에서 다시 그린 화면만으로도 학습시켰습니다. 배 위에서 정지 소켓과 흔들림 갑판에 각각 20번씩 실물로 시험했습니다. 매 시도를 사람이 녹화 화면에서 성공이나 실패로 판정했고, 판정마다 기록 파일(`result.json`)이 남습니다.
+
+| 학습 데이터 | 정지 소켓 | 흔들림 갑판 |
+|---|---|---|
+| 사람 원격조종 시범 | 20 / 20 | 20 / 20 |
+| Isaac Sim 트윈 화면만 | 20 / 20 | 19 / 20 |
+
+- 20번 모두 꽂아도 95% 신뢰수준에서 성공률 84% 이상이라는 정도까지만 말할 수 있습니다(19/20이면 76% 이상). 두 정책의 차이도 40번씩으로는 가리지 못했습니다.
+- 트윈으로 배운 모델이 매번 소켓 오른쪽 아래 5 mm에 박혔습니다(현장에서 본 것이고 판정 파일은 없습니다). 무작위 실수라면 방향이 늘 같을 리 없어서 가상 카메라를 의심했고, 후보 카메라를 실물 화면 옆에 나란히 렌더해 맞춘 뒤 다시 학습하자 꽂았습니다.
+- MuJoCo에서 0.3초 뒤 소켓 위치를 예측해 꽂으면 6 cm 파도에서 88%, 지금 보이는 위치를 따라가면 46%였습니다(같은 파도 100번). 같은 실험을 Isaac Sim 물리로 옮기면 따라가기도 100%가 나와 재현되지 않았고, 원인은 아직 모릅니다. 이 예측 제어기는 실물 정책에 붙이지 않았습니다.
+- 코드는 AI 코딩 에이전트와 같이 짰습니다. 무엇을 만들지, 실험을 어떻게 할지, 무엇을 성공으로 칠지는 제가 정했고 하드웨어 디버깅도 직접 했습니다. 에이전트가 내놓은 숫자와 해석은 기록 파일과 대조해 틀린 것을 버렸습니다.
+
+<br>
+
+<a name="track"></a>
+
+### 카메라 자율주행 Sim-to-Real ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square)
+
+[track-digital-twin](https://github.com/gawbi/track-digital-twin) · 팀 과제, 교육부 매치업 심화과정 경진대회(로봇 분야) 포스터 부문 최우수상, 실무보고서 부문 우수상
+
+팀 과제 중 제가 맡은 부분은 Isaac Sim 디지털 트윈과 Sim-to-Real 진단입니다. 과제는 Raspberry Pi 5 차량이 카메라 한 대로 田자 트랙을 달리며 표지를 읽고 출발점으로 돌아오는 것이고, 최종 차량 소프트웨어와 12월 4일 시연 기록은 팀원 저장소 [AutoMobile](https://github.com/Edwin29/AutoMobile)에 있습니다.
+트랙을 Isaac Sim에 옮겨 놓고 카메라 영상만 보고 운전하는 CNN을 학습했는데, 시뮬레이터에서는 10번 모두 완주한 모델이 실제 트랙에서는 커브 4곳에서 전부 벗어났습니다. 그 차이를 하나씩 찾았습니다.
+
+- 실차가 벗어난 곳은 모두 조명이 매트에 반사되는 모서리였습니다. 같은 모델에 반사, 밝기, 모터 차이를 넣으면 시뮬레이터에서도 5번 모두 1m 안에서 이탈했습니다.
+- 시뮬레이터의 바퀴는 제자리 회전을 명령의 3~9%밖에 재현하지 못했습니다. 실차에서 잰 회전 효율(0.43)로 스키드 조향 모델을 다시 만들었습니다.
+- 처음에는 회전 값만 보고 "세 모델 모두 사람의 절반만 꺾는다"고 판단했다가, 차가 그리는 곡률(회전 ÷ 전진)로 다시 보고 바로잡았습니다. 덜 꺾는 건 합성 데이터만 쓴 모델 하나였고, 반사와 가혹 조건을 넣은 합성 데이터로 다시 학습하자(A5b) 커브 곡률은 사람과 비슷해졌습니다. 다만 반사, 밝기, 모터 차이를 한꺼번에 넣은 가혹 조건은 아직 5번 모두 실패합니다.
+- 최종 시연 차량은 팀원이 자체 시뮬레이터에서 DAgger로 학습한 모델로 달렸고, A5b는 그 최종 비교의 [기준 모델](https://github.com/Edwin29/AutoMobile/blob/main/lab/cnn_finetune/results/DAGGER_REPORT.md)로 쓰였습니다. A5b로 실차를 달린 기록은 없습니다.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-light.svg" />
+  <img width="100%" alt="실제 커브 사진에서 모델이 그리는 곡률: 합성 데이터만 0.35, 반사·가혹 합성 0.64, 실제 데이터만 0.78, 사람 운전 0.60" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
+</picture>
+</div>
+
+<br>
+
+<a name="cuas"></a>
+
+### 대드론 감시 비전 ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square)
+
+[VVS](https://github.com/gawbi/VVS) · 시각지능학습 기말 프로젝트
+
+공개 열화상·가시광 영상 650클립에서 드론, 새, 항공기, 헬기를 구분하고 궤적을 예측해 카메라를 돌리는 감시 파이프라인입니다.
+원 데이터셋의 라벨을 프레임 단위로 복원해 [공개](https://huggingface.co/datasets/gawbi/cuas-labels)했고(20만 프레임), 같은 장면이 학습과 평가에 섞이지 않게 그룹 단위로 나눴습니다.
+
+| 외형 인코더 (같은 분할, 같은 학습 예산) | 균형정확도 (4클래스, 트랙 전체, 정답 궤적 기준, 시드 6개) |
+|---|---|
+| 작은 CNN, 처음부터 학습 | 0.778 ± 0.019 |
+| DINOv2 ViT-S/14 고정 | 0.785 ± 0.007 |
+| DINOv2 + LoRA, 전체 파라미터의 1.25%만 학습 | **0.840 ± 0.012** |
+
+- 사전학습 모델을 얼려 쓰면 작은 CNN과 차이가 없었고, LoRA로 조금만 학습하자 6개 시드 모두에서 점수가 올랐습니다(시드 평균 +0.062, 시드별 +0.029 ~ +0.110). 가장 낮은 시드 하나는 신뢰구간 하한이 0에 걸립니다.
+- 토큰 순서를 섞어도 점수가 거의 같아서(0.840 → 0.834), 이득은 외형 표현에서 왔고 시간 모델(Track Transformer) 자체의 이득은 확인하지 못했다고 적었습니다.
+- 유튜브 출처 클립에서 이득이 유독 커서(+0.200) 일부는 출처 단서일 수 있습니다. 원저자가 촬영한 클립만 봐도 이득은 남았습니다(+0.059).
+- 새로 촬영한 영상은 없고, 평가는 정답 궤적 기준입니다. 실제 검출기가 만든 트랙에서는 아직 확인하지 않았습니다.
+
+범위는 감시 센서의 탐지, 식별, 추적, 예측까지이고 무기 조준이나 요격은 다루지 않습니다.
+
+<br>
+
+<a name="haegeum"></a>
+
+### UAV·UGV 센서 변조 탐지 ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
+
+[haegeum-addon](https://github.com/gawbi/haegeum-addon) · DAH 2026 국방 AI 해커톤, 팀 해금의 방어 모듈과 공격 시뮬레이션 부분
+
+UAV, UGV 센서가 조작됐는지 VAE 재구성 오차로 잡는 ROS2 모듈입니다. 공격을 만드는 에이전트(Red Agent)를 따로 짜서 검증했고, 추론은 [CPU 스레드 1개, batch=1](https://github.com/gawbi/haegeum-addon/blob/main/benchmarks/README.md)에서 p99 0.119ms(UAV), 0.041ms(UGV)였습니다.
+
+- UAV 모델에 학습에 없던 공격을 넣어 보니 GPS 동결과 재전송은 GPS와 IMU의 잔차로 모두 잡았지만, 전체 센서 동결은 하나도 못 잡았습니다(Recall 0). 20행이 똑같으면 복원이 가장 쉬워 점수가 정상보다 낮아지는, 단방향 임계값 규칙의 사각지대입니다.
+- MuJoCo에서 UGV를 몰며 GPS 위치를 속여 보니 기존 피처 10개로는 거의 못 잡았고, GPS 위치와 휠 오도메트리의 잔차 2개를 더하자 드리프트와 동결은 모두 잡혔습니다. 고정 편향 4 m는 Recall 0.73에 그쳤고, 평지와 시드 하나 조건입니다.
+- 예전에 보고하던 Recall 0.714는 모델이 놓친 것이 아니라, 공격이 들어가지 않은 윈도우까지 양성으로 센 라벨 탓이었습니다(미탐 707건 중 693건). 처음 적은 원인 설명이 틀려서 정정한 평가를 따로 적었습니다. 모두 합성 데이터와 시뮬레이션이라 실제 기체에서 같은 숫자가 나온다고는 말하지 않습니다.
+
+<br>
+
+### 휴머노이드 보행 강화학습 ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
 
 [robotics-rl-study](https://github.com/gawbi/robotics-rl-study)
 
 PPO를 직접 짜서 CartPole로 확인한 뒤, Isaac Lab에서 Unitree G1의 평지 보행을 학습했습니다(4,096개 환경, 1,500 iteration, 약 27분).
 발을 들어 올리는 보상(`feet_air_time`) 하나만 끄고 다시 학습해 보니, 넘어지는 비율과 명령 추종은 거의 같았고 발 미끄러짐 벌점만 32% 커졌습니다.
-시드 하나로 본 결과라 시드를 늘려 다시 확인할 생각입니다.
+시드 하나로 본 결과라 아직 확정하지 않았습니다.
 
 <div align="center">
 <a href="https://github.com/gawbi/robotics-rl-study/blob/main/day5-g1-reward-experiment/notes.md"><img width="100%" alt="왼쪽은 기본 보상, 오른쪽은 feet_air_time을 끈 정책" src="https://raw.githubusercontent.com/gawbi/robotics-rl-study/main/day5-g1-reward-experiment/images/exp0_vs_exp1.gif" /></a>
@@ -53,22 +146,39 @@ PPO를 직접 짜서 CartPole로 확인한 뒤, Isaac Lab에서 Unitree G1의 �
 
 <br>
 
-### 말하고 걷는 상상부기 (캡스톤 준비)
+### 말하고 걷는 상상부기 (캡스톤 준비) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
 
-<div align="center">
-<img width="300" alt="상상부기 로봇 MuJoCo 시뮬레이션" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/bugi-reel-day1.gif" />
-</div>
+<img align="right" width="200" alt="상상부기 로봇 MuJoCo 시뮬레이션: 무게중심 확인, 후드티 비교, 원본 보행 정책으로 걷기" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/bugi-sim.gif" />
 
 한성대 마스코트 상상부기 모양의 이족보행 로봇입니다. [Open Duck Mini v2](https://github.com/apirrone/Open_Duck_Mini)의 다리를 그대로 쓰고, 실물을 만들기 전에 MuJoCo로 외형부터 맞춰 봤습니다.
 동상 비율대로 만들면 무게중심이 발 뒤로 가서 서지 못했고, 몸통과 머리를 앞으로 옮기고 배터리를 배 쪽으로 내려서 해결했습니다. 원본 보행 정책을 부기 무게 모델에 그대로 돌려 13초 동안 86cm를 걸었습니다.
 실물 제작과 부기용 정책 학습은 다음 학기에 합니다. 학교 캐릭터를 쓰는 프로젝트라 저장소는 비공개입니다(캐릭터, 로고 © 한성대학교).
 
+<br clear="right">
+
 <br>
 
-### 이전 프로젝트
+<details>
+<summary><b>짧게 만든 것</b> · 해커톤 서비스, MCP 서버, 대회 기록</summary>
+<br>
 
-**[haegeum-addon](https://github.com/gawbi/haegeum-addon)**
-UAV, UGV 센서가 조작됐는지 VAE 재구성 오차로 잡는 ROS2 모듈입니다. 공격을 만드는 에이전트를 따로 짜서 검증했고, 추론은 CPU 한 스레드에서 p99 0.041ms(UGV)였습니다. SHAP을 붙이다가 예전 분석에서 틀린 부분을 찾아 고쳤습니다.
+**[한줄회의](https://github.com/gawbi/hanjul)** (2026 DevFest AFK)
+팀원마다 "화요일 오후 빼고 다 돼" 같은 문장 하나만 쓰면 모두 되는 시간이 나오는 회의 시간 잡기입니다. AI는 문장 해석만 하고, 겹치는 시간 계산은 일반 코드가 합니다. 해석 정확도는 아직 재지 않았습니다.
+
+**[알바·근로 권리 도우미 MCP](https://github.com/gawbi/labor-rights-helper-mcp)**
+노동법 조문 327개와 판례 30건, 행정해석 59건을 찾아 주고 주휴수당, 퇴직금 같은 금액을 계산하는 MCP 서버입니다. 튜닝에 쓰지 않은 30문항에서 Recall@5가 0.80입니다(어절 BM25만 쓰면 0.10).
+
+**[IRC 2026 자율용접 트러블슈팅](https://gawbi.github.io/irc2026-troubleshooting/)**
+리더 팔 시연을 ACT로 따라 하는 레이저 가상용접 팔로 본선에 진출한 팀의 문제 기록과 발표 자료입니다.
+
+**[SEOUL MICROFACTORY](https://gawbi.github.io/seoul-microfactory/)**
+Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 프로젝트의 소개 사이트입니다. 아직 기획 단계라 수치는 비워 뒀습니다.
+
+</details>
+
+<details>
+<summary><b>이전 프로젝트</b> · AI 생성 리뷰 탐지, 음성 딥페이크 탐지, 공부 기록</summary>
+<br>
 
 **[hc-roberta-cross-attention](https://github.com/gawbi/hc-roberta-cross-attention)**
 수치 피처와 텍스트 임베딩을 Cross-Attention으로 합치는 분류기입니다. F1 0.9832가 나왔는데 TF-IDF만 써도 0.9744가 나와서, 점수 대부분이 데이터셋 자체의 단서에서 온다는 걸 같이 적어 뒀습니다.
@@ -78,21 +188,25 @@ UAV, UGV 센서가 조작됐는지 VAE 재구성 오차로 잡는 ROS2 모듈입
 
 그 밖에 [MENDAI](https://github.com/gawbi/MENDAI)(운동화 손상 탐지, 팀), [robotics-from-scratch](https://github.com/gawbi/robotics-from-scratch)(2링크 팔 기구학 공부), [robotics-roadmap](https://gawbi.github.io/robotics-roadmap/#/me)(로보틱스 공부 기록 사이트), [legacy-archive](https://github.com/gawbi/legacy-archive)(2020년 C/C++ 수업 코드)가 있습니다.
 
+</details>
+
 <br>
+
+<a name="private"></a>
 
 ### 비공개로 진행 중인 것
 
-데이터가 기관 소유이거나 발표 전 연구라서 코드를 올리지 못한 작업입니다.
+코드를 아직 공개하지 않은 작업입니다.
 
-- **PlugBot** (해커톤): SO-101 로봇팔로 파도에 흔들리는 선박 충전 소켓에 플러그를 꽂습니다. MuJoCo에서 카메라 지연을 넣고 비교해 보니, 파고 8cm에서 최신 위치를 따라가는 방식은 6.7%, 0.3초 뒤를 예측해 꽂는 방식은 80% 성공했습니다. 실물 실험을 준비하고 있습니다.
+- **Voice Factory** (Physical AI Hackathon Korea 2위): Rokid 안경 음성으로 Agora 대화형 AI, MCP, ROS 2를 거쳐 Isaac Sim 가상 공장 로봇을 움직이는 관제 데모입니다.
+- **큐웬 로봇** (Build with Qwen 해커톤 우수상): 규칙 문서 한 줄을 고치면 재학습 없이 행동이 바뀌는 돌봄 로봇팔입니다. 지시문 20개를 세 번 풀어 58/60, 틀린 계획은 모두 코드 검증에서 걸렸습니다.
+- **도로 균열 실링 가상 실험** (구리시 정책제안 공모전): 트럭에 얹은 UR10e가 균열을 메우는 과정을 Isaac Sim에서 따져 보고, 팔이 한 번에 차로 폭의 69%에만 닿는다는 결과로 계획을 고쳤습니다.
 - **숙련 용접공 위빙 자동화** (산학 과제): 숙련공의 손기술을 로봇이 배워 재현하게 하는 과제입니다. 기업과의 과제라 내용은 공개하기 어렵습니다.
-- **VLM 보조 라벨링**: 로봇 과제의 성공/실패를 로컬 VLM이 먼저 판단하고 사람은 일부만 검토하는 파이프라인입니다. 연구실 발표 전입니다.
-- **보상 기반 critic shaping 연구 인수인계**: 지도교수님 연구의 원본 결과를 다시 집계해 확인하고 인수인계 자료를 정리했습니다.
-- **라만 스펙트럼 전처리** (2026.01~07): 선행 연구자의 RSGAN, RSBPCNN 구현을 이어받아 개선했습니다. 원 구현의 공개 동의를 기다리고 있습니다.
+- **VLM 보조 라벨링**: 로봇 과제의 성공/실패를 로컬 VLM이 먼저 판단하고 사람은 일부만 검토합니다. 연구실 발표 전입니다.
+- **보상 기반 critic shaping 연구 인수인계**: 지도교수님 연구의 원본 결과를 다시 집계해 확인했습니다.
+- **라만 스펙트럼 전처리** (2026.01~07): 선행 연구자의 RSGAN, RSBPCNN 구현을 이어받아 개선했고, 원 구현의 공개 동의를 기다립니다.
 
 <br>
-
-안 풀리는 문제 앞에서는 밥 먹는 것도 잊고, 안 되면 될 때까지 들이받는 박치기공룡입니다.
 
 ### 사용하는 도구
 
@@ -100,9 +214,14 @@ UAV, UGV 센서가 조작됐는지 VAE 재구성 오차로 잡는 ROS2 모듈입
 <img src="https://img.shields.io/badge/Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
 <img src="https://img.shields.io/badge/Isaac_Lab-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
 <img src="https://img.shields.io/badge/MuJoCo-1F2937?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LeRobot-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
 <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
 </p>
+
+<br>
+
+안 풀리는 문제 앞에서는 밥 먹는 것도 잊고, 안 되면 될 때까지 들이받는 박치기공룡입니다.

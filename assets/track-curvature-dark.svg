@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 332" width="1200" height="332" role="img" aria-label="커브 곡률: 합성만 0.35, 반사 가혹 합성 0.64, 실제만 0.78, 사람 0.60">
+<rect width="1200" height="332" fill="#0D1117"/>
+<text x="62" y="52" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12" letter-spacing="2.4" fill="#7D8590">ISAAC SIM &#8594; RASPBERRY PI 5 &#183; CAMERA-ONLY CNN</text>
+<text x="62" y="86" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#E6EDF3">시뮬레이터에서만 배운 차는 커브에서 덜 꺾었다</text>
+<text x="62" y="114" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="14" fill="#8B949E">곡률 = 회전 &#247; 전진 &#183; 실제 검증 세션의 커브 사진 581장, 중앙값 &#183; 사진 기준 오프라인 값</text>
+<rect x="46" y="136" width="1108" height="178" rx="10" fill="#11161D" stroke="#1F2630"/>
+<text x="70" y="182" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#E6EDF3">합성 데이터만</text>
+<text x="70" y="201" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="11.5" fill="#7D8590">A · lane-v4b</text>
+<rect x="360" y="176" width="560" height="9" rx="4.5" fill="#21262D"/>
+<rect x="360" y="176" width="196.0" height="9" rx="4.5" fill="#F0883E"/>
+<text x="566.0" y="185" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#E6EDF3">0.35</text>
+<text x="1134" y="185" text-anchor="end" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="13.5" fill="#7D8590">실차 커브 4곳 모두 이탈</text>
+<text x="70" y="228" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#E6EDF3">반사·가혹 합성</text>
+<text x="70" y="247" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="11.5" fill="#7D8590">A5b · lane-v5b</text>
+<rect x="360" y="222" width="560" height="9" rx="4.5" fill="#21262D"/>
+<rect x="360" y="222" width="358.4" height="9" rx="4.5" fill="#58A6FF"/>
+<text x="728.4" y="231" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#E6EDF3">0.64</text>
+<text x="1134" y="231" text-anchor="end" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="13.5" fill="#7D8590">실차 주행 기록 없음</text>
+<text x="70" y="274" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#E6EDF3">실제 데이터만</text>
+<text x="70" y="293" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="11.5" fill="#7D8590">B · 6,393장</text>
+<rect x="360" y="268" width="560" height="9" rx="4.5" fill="#21262D"/>
+<rect x="360" y="268" width="436.8" height="9" rx="4.5" fill="#6E7681"/>
+<text x="806.8" y="277" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#E6EDF3">0.78</text>
+<text x="1134" y="277" text-anchor="end" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="13.5" fill="#7D8590">실차 반사 구간에서 이탈</text>
+<line x1="696.0" y1="156" x2="696.0" y2="290" stroke="#C9D1D9" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.75"/>
+<text x="702.0" y="163" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="11.5" fill="#C9D1D9" opacity="0.85">사람 운전 0.60</text>
+</svg>
