@@ -33,6 +33,7 @@
 - **2026.12** 교육부 매치업 심화과정 경진대회 로봇 분야 **2관왕**(포스터 최우수상, 실무보고서 우수상) · [카메라 자율주행](#track), 팀 과제 · [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
 - **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전 · [Voice Factory](#private), 비공개
 - **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위) · [큐웬 로봇](#private), 비공개
+- **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Zero Shot Robots 트랙 **3위** · WABBIT, 3인 팀 · reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
 - **2026.11\~12** **인턴** 퓨처렉스 AI연구소(6주) · 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전)
 
 <br>
