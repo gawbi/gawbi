@@ -31,10 +31,10 @@
 
 - **2026.11** 동남권 멀티도메인 모빌리티 비즈니스 해커톤 **본선 우수상(공동 2위, 107팀)**, 부산테크노파크원장상 · [PlugBot](#plugbot), 팀장
 - **2026.12** 교육부 매치업 심화과정 경진대회 로봇 분야 **2관왕**(포스터 최우수상, 실무보고서 우수상) · [카메라 자율주행](#track), 팀 과제 · [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
-- **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전 · [Voice Factory](#private), 비공개
-- **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위) · [큐웬 로봇](#private), 비공개
+- **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전 · [Factory HUD](#hackathon)
+- **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위) · [큐웬 로봇](#hackathon)
 - **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Zero Shot Robots 트랙 **3위** · WABBIT, 3인 팀 · reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
-- **2026.12** 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가) · [로보캐스트](https://github.com/gawbi/robocast), 4인 팀 도플러 팀장 · 기지국이 0.3~1초 뒤의 지연과 끊김을 예보해 로봇이 미리 대비, 2초 끊김 시뮬레이션에서 성공률 76.9% → 98.2%
+- **2026.12** 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가) · [로보캐스트](#hackathon), 4인 팀 도플러 팀장
 - **2026.11\~12** **인턴** 퓨처렉스 AI연구소(6주) · 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전)
 
 <br>
@@ -108,6 +108,16 @@
 
 <br>
 
+<a name="hackathon"></a>
+
+### 12월 해커톤 수상작
+
+- **[Factory HUD](https://github.com/gawbi/rokid-factory-voice)** (Physical AI Hackathon Korea 2위, 개인전): Rokid 안경 음성으로 Agora 대화형 AI, MCP, ROS 2를 거쳐 Isaac Sim 가상 공장 로봇을 움직이는 관제 데모입니다. [시연 영상](https://www.youtube.com/watch?v=1l-4XGiMBTY)
+- **[큐웬 로봇](https://github.com/gawbi/qwen-robot)** (Build with Qwen 해커톤 우수상): 규칙 문서 한 줄을 고치면 재학습 없이 행동이 바뀌는 돌봄 로봇팔입니다. 지시문 20개를 세 번 풀어 58/60, 틀린 계획은 모두 코드 검증에서 걸렸습니다.
+- **[로보캐스트](https://github.com/gawbi/robocast)** (차세대통신 x 융합 창업 아이디어 경진대회 AWS 특별상, 팀장): 기지국이 0.3~1초 뒤의 지연과 끊김을 예보해 로봇이 미리 대비하게 하는 통신 예보입니다. 2초 끊김 시뮬레이션에서 예보를 받으면 성공률이 76.9%에서 98.2%로 올랐습니다(조건당 3,072회). 실제 로봇과 실제 통신망에서는 재지 않았습니다.
+
+<br>
+
 <a name="haegeum"></a>
 
 ### UAV·UGV 센서 변조 탐지 ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
@@ -158,6 +168,9 @@ PPO를 직접 짜서 CartPole로 확인한 뒤, Isaac Lab에서 Unitree G1의 �
 **[알바·근로 권리 도우미 MCP](https://github.com/gawbi/labor-rights-helper-mcp)**
 노동법 조문 327개와 판례 30건, 행정해석 59건을 찾아 주고 주휴수당, 퇴직금 같은 금액을 계산하는 MCP 서버입니다. 튜닝에 쓰지 않은 30문항에서 Recall@5가 0.80입니다(어절 BM25만 쓰면 0.10).
 
+**[도로 균열 실링 가상 실험](https://github.com/gawbi/crackseal-sim)** (구리시 정책제안 공모전)
+트럭에 얹은 UR10e가 균열을 메우는 과정을 Isaac Sim에서 따져 보고, 팔이 한 번에 차로 폭의 69%에만 닿는다는 결과로 계획을 고쳤습니다.
+
 **[SEOUL MICROFACTORY](https://gawbi.github.io/seoul-microfactory/)**
 Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 프로젝트의 소개 사이트입니다. 아직 기획 단계라 수치는 비워 뒀습니다.
 
@@ -187,13 +200,10 @@ Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 
 
 - **숙련 용접공 위빙 자동화** (산학 과제): 숙련공의 손기술을 로봇이 배워 재현하게 하는 과제입니다. 기업과의 과제라 내용은 공개하기 어렵습니다.
 - **대드론 감시 비전** (시각지능학습 기말 프로젝트): 공개 열화상·가시광 650클립에서 드론, 새, 항공기, 헬기를 구분합니다. DINOv2에 LoRA를 붙여 균형정확도를 0.778에서 0.840으로 올렸고(시드 6개, 정답 궤적 기준), 실제 검출기가 만든 트랙에서는 아직 확인하지 않았습니다. 범위는 탐지, 식별, 추적까지이고 무기 조준이나 요격은 다루지 않습니다.
-- **Voice Factory** (Physical AI Hackathon Korea 2위): Rokid 안경 음성으로 Agora 대화형 AI, MCP, ROS 2를 거쳐 Isaac Sim 가상 공장 로봇을 움직이는 관제 데모입니다.
-- **큐웬 로봇** (Build with Qwen 해커톤 우수상): 규칙 문서 한 줄을 고치면 재학습 없이 행동이 바뀌는 돌봄 로봇팔입니다. 지시문 20개를 세 번 풀어 58/60, 틀린 계획은 모두 코드 검증에서 걸렸습니다.
 
 <details>
-<summary>그 밖에 4건</summary>
+<summary>그 밖에 3건</summary>
 
-- **도로 균열 실링 가상 실험** (구리시 정책제안 공모전): 트럭에 얹은 UR10e가 균열을 메우는 과정을 Isaac Sim에서 따져 보고, 팔이 한 번에 차로 폭의 69%에만 닿는다는 결과로 계획을 고쳤습니다.
 - **VLM 보조 라벨링**: 로봇 과제의 성공/실패를 로컬 VLM이 먼저 판단하고 사람은 일부만 검토합니다. 연구실 발표 전입니다.
 - **보상 기반 critic shaping 연구 인수인계**: 지도교수님 연구의 원본 결과를 다시 집계해 확인했습니다.
 - **라만 스펙트럼 전처리** (2026.01~07): 선행 연구자의 RSGAN, RSBPCNN 구현을 이어받아 개선했고, 원 구현의 공개 동의를 기다립니다.
