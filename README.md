@@ -34,6 +34,7 @@
 - **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전 · [Voice Factory](#private), 비공개
 - **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위) · [큐웬 로봇](#private), 비공개
 - **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Zero Shot Robots 트랙 **3위** · WABBIT, 3인 팀 · reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
+- **2026.12** 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가) · [로보캐스트](https://github.com/gawbi/robocast), 4인 팀 도플러 팀장 · 기지국이 0.3~1초 뒤의 지연과 끊김을 예보해 로봇이 미리 대비, 2초 끊김 시뮬레이션에서 성공률 76.9% → 98.2%
 - **2026.11\~12** **인턴** 퓨처렉스 AI연구소(6주) · 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전)
 
 <br>
