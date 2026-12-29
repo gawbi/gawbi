@@ -12,7 +12,7 @@
 
 **AI 네이티브 인재가 로봇으로 현장 문제를 풉니다.**
 
-김광빈 · 한성대학교 컴퓨터공학부(2027년 8월 졸업 예정) · **지원 분야: 제조 현장 로봇 학습(Sim-to-Real: 용접, 빈피킹, 조립)** · 두 번째 분야: 방산·감시 AI
+김광빈 · 한성대학교 빅데이터트랙/AI응용학과(2027년 8월 졸업 예정) · **지원 분야: 제조 현장 로봇 학습(Sim-to-Real: 용접, 빈피킹, 조립)** · 두 번째 분야: 방산·감시 AI
 
 | 분야 | 대표 결과 | 검증 |
 |---|---|---|
@@ -33,7 +33,7 @@
 - **2026.12** 교육부 매치업 심화과정 경진대회 로봇 분야 **2관왕**(포스터 최우수상, 실무보고서 우수상) · [카메라 자율주행](#track), 팀 과제 · [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
 - **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전 · [Factory HUD](#hackathon)
 - **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위) · [큐웬 로봇](#hackathon)
-- **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Zero Shot Robots 트랙 **3위** · WABBIT, 3인 팀 · reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
+- **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Track 1 (Codex × Robot Arm) **3위** · WABBIT, 3인 팀 · reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
 - **2026.12** 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가) · [로보캐스트](#hackathon), 4인 팀 도플러 팀장
 - **2026.11\~12** **인턴** 퓨처렉스 AI연구소(6주) · 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전)
 
@@ -113,7 +113,7 @@
 ### 12월 해커톤 수상작
 
 - **[Factory HUD](https://github.com/gawbi/rokid-factory-voice)** (Physical AI Hackathon Korea 2위, 개인전): Rokid 안경 음성으로 Agora 대화형 AI, MCP, ROS 2를 거쳐 Isaac Sim 가상 공장 로봇을 움직이는 관제 데모입니다. [시연 영상](https://www.youtube.com/watch?v=1l-4XGiMBTY)
-- **[큐웬 로봇](https://github.com/gawbi/qwen-robot)** (Build with Qwen 해커톤 우수상): 규칙 문서 한 줄을 고치면 재학습 없이 행동이 바뀌는 돌봄 로봇팔입니다. 지시문 20개를 세 번 풀어 58/60, 틀린 계획은 모두 코드 검증에서 걸렸습니다.
+- **[큐웬 로봇](https://github.com/gawbi/qwen-robot)** (Build with Qwen 해커톤 우수상): 규칙 문서 한 줄을 고치면 재학습 없이 행동이 바뀌는 돌봄 로봇팔입니다. 지시문 20개를 세 번 풀어 58/60, 약통을 잘못 옮기려 한 계획 8건은 모두 코드 검증에서 걸렸습니다.
 - **[로보캐스트](https://github.com/gawbi/robocast)** (차세대통신 x 융합 창업 아이디어 경진대회 AWS 특별상, 팀장): 기지국이 0.3~1초 뒤의 지연과 끊김을 예보해 로봇이 미리 대비하게 하는 통신 예보입니다. 2초 끊김 시뮬레이션에서 예보를 받으면 성공률이 76.9%에서 98.2%로 올랐습니다(조건당 3,072회). 실제 로봇과 실제 통신망에서는 재지 않았습니다.
 
 <br>
