@@ -15,7 +15,7 @@
 <rect x="360" y="222" width="560" height="9" rx="4.5" fill="#E1E6EB"/>
 <rect x="360" y="222" width="358.4" height="9" rx="4.5" fill="#0969DA"/>
 <text x="728.4" y="231" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#1F2328">0.64</text>
-<text x="1134" y="231" text-anchor="end" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="13.5" fill="#656D76">실차 주행 기록 없음</text>
+<text x="1134" y="231" text-anchor="end" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="13.5" fill="#656D76">CNN 단독 실차 시험 없음</text>
 <text x="70" y="274" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1F2328">실제 데이터만</text>
 <text x="70" y="293" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="11.5" fill="#656D76">B · 6,393장</text>
 <rect x="360" y="268" width="560" height="9" rx="4.5" fill="#E1E6EB"/>

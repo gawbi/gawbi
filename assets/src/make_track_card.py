@@ -17,7 +17,7 @@ SANS = "ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic 
 
 ROWS = [
     ("합성 데이터만", "A · lane-v4b", 0.35, "a", "실차 커브 4곳 모두 이탈"),
-    ("반사·가혹 합성", "A5b · lane-v5b", 0.64, "b", "실차 주행 기록 없음"),
+    ("반사·가혹 합성", "A5b · lane-v5b", 0.64, "b", "CNN 단독 실차 시험 없음"),
     ("실제 데이터만", "B · 6,393장", 0.78, "c", "실차 반사 구간에서 이탈"),
 ]
 HUMAN = 0.60
