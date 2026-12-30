@@ -12,14 +12,14 @@
 
 **AI 네이티브 인재가 로봇으로 현장 문제를 풉니다.**
 
-김광빈 · 한성대학교 빅데이터트랙/AI응용학과(2027년 8월 졸업 예정) · **지원 분야: 제조 현장 로봇 학습(Sim-to-Real: 용접, 빈피킹, 조립)** · 두 번째 분야: 방산·감시 AI
+김광빈, 한성대학교 빅데이터트랙/AI응용학과(2027년 8월 졸업 예정). 지원 분야는 **제조 현장 로봇 학습(Sim-to-Real: 용접, 빈피킹, 조립)**이고, 두 번째 분야는 방산과 감시 AI입니다.
 
 | 분야 | 대표 결과 | 검증 |
 |---|---|---|
-| **로봇 학습** | [PlugBot](#plugbot): SO-101 팔이 흔들리는 갑판에서 실물로 꽂기. 사람 시범으로 배워 20/20, 시뮬레이터 화면만으로 배워 19/20 (시도마다 판정 파일, 95% 하한 84%·76%) | ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
+| **로봇 학습** | [PlugBot](#plugbot): SO-101 팔이 흔들리는 갑판에서 실물로 꽂기. 사람 시범으로 배워 20/20, 시뮬레이터 화면만으로 배워 19/20 (시도마다 판정 파일, 95% 하한 84%, 76%) | ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
 | **용접 로봇** | [레이저 가상용접 팔](#weldbot): 제 몫은 레이저 홀더 설계(출력해 실물 시험), ACT 영상 변형 재학습(오프라인 검증, 실물 비교 전)<br><sub>팀 과제, IRC 2026 본선 진출</sub> | ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) |
 | **Sim-to-Real** | [카메라 자율주행](#track) (팀 과제): 시뮬레이터 10/10 완주 모델이 실차 커브 4곳에서 모두 이탈. 원인을 반사, 바퀴 회전(효율 0.43), 곡률(0.35 → 0.64, 사람 운전 0.60)로 하나씩 측정. 고친 모델은 실차 미시험 | ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
-| **방산·감시 AI**<br><sub>두 번째 분야</sub> | [대드론 감시 비전](#private) (데이터셋 평가), [UAV·UGV 센서 변조 탐지](#haegeum) (합성 데이터) | ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) |
+| **방산, 감시 AI**<br><sub>두 번째 분야</sub> | [대드론 감시 비전](#private) (데이터셋 평가), [UAV, UGV 센서 변조 탐지](#haegeum) (합성 데이터) | ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) |
 
 시간의 한계는 AI로 돌파하고, 기술의 한계는 직접 들이받아 뚫어냅니다.
 
@@ -29,13 +29,13 @@
 
 ### 수상과 경력
 
-- **2026.11** 동남권 멀티도메인 모빌리티 비즈니스 해커톤 **본선 우수상(공동 2위, 107팀)**, 부산테크노파크원장상 · [PlugBot](#plugbot), 팀장
-- **2026.12** 교육부 매치업 심화과정 경진대회 로봇 분야 **2관왕**(포스터 최우수상, 실무보고서 우수상) · [카메라 자율주행](#track), 팀 과제 · [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
-- **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전 · [Factory HUD](#hackathon)
-- **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위) · [큐웬 로봇](#hackathon)
-- **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Track 1 (Codex × Robot Arm) **3위** · WABBIT, 3인 팀 · reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
-- **2026.12** 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가) · [로보캐스트](#hackathon), 4인 팀 도플러 팀장
-- **2026.11\~12** **인턴** 퓨처렉스 AI연구소(6주) · 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전)
+- **2026.11** 동남권 멀티도메인 모빌리티 비즈니스 해커톤 **본선 우수상(공동 2위, 107팀)**, 부산테크노파크원장상, [PlugBot](#plugbot), 팀장
+- **2026.12** 교육부 매치업 심화과정 경진대회 로봇 분야 **2관왕**(포스터 최우수상, 실무보고서 우수상), [카메라 자율주행](#track), 팀 과제, [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
+- **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전, [Factory HUD](#hackathon)
+- **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위), [큐웬 로봇](#hackathon)
+- **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Track 1 (Codex × Robot Arm) **3위**, [WABBIT](https://github.com/gawbi/dreamrobot), 3인 팀, reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
+- **2026.12** 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가), [로보캐스트](#hackathon), 4인 팀 도플러 팀장
+- **2026.11\~12** **인턴** 퓨처렉스 AI연구소(6주), 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전). [rotor-bin-picking](https://github.com/gawbi/rotor-bin-picking), [lite6-bin-picking](https://github.com/gawbi/lite6-bin-picking)
 
 <br>
 
@@ -49,7 +49,7 @@
 
 ### PlugBot: 흔들리는 배에 혼자 충전 플러그 꽂기 ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
 
-[plugbot](https://github.com/gawbi/plugbot) · [웹페이지](https://gawbi.github.io/plugbot/) · 4인 팀 Land2Sea 팀장, 소프트웨어 전체 담당
+[plugbot](https://github.com/gawbi/plugbot), [웹페이지](https://gawbi.github.io/plugbot/), 4인 팀 Land2Sea 팀장, 소프트웨어 전체 담당
 
 <div align="center">
 <a href="https://github.com/gawbi/plugbot"><img width="100%" alt="왼쪽은 사람 시범으로, 가운데는 시뮬레이터 화면만으로 배운 실물 SO-101이 흔들리는 소켓에 꽂는 장면. 오른쪽은 같은 동작을 Isaac Sim의 UR10e로 옮긴 시각화" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/plugbot-hero.gif" /></a>
@@ -73,12 +73,12 @@
 
 ### 레이저 가상용접 팔 (IRC 2026 매니퓰레이터) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square)
 
-[irc2026-weldbot](https://github.com/gawbi/irc2026-weldbot) · [트러블슈팅 기록](https://gawbi.github.io/irc2026-troubleshooting/) · 팀 뉴트로 아크, 본선 진출
+[irc2026-weldbot](https://github.com/gawbi/irc2026-weldbot), [트러블슈팅 기록](https://gawbi.github.io/irc2026-troubleshooting/), 팀 뉴트로 아크, 본선 진출
 
-사람이 리더 팔로 용접 동작을 시연하면 ACT가 따라 배우고, SO-102 팔이 레이저 포인터로 용접선을 따라갑니다. 실제 아크 용접은 하지 않습니다. 원본은 팀 저장소(donghee-ai/irc2026)라 커밋 대부분이 팀원 계정입니다. 텔레옵 시연 수집과 실물 실행·분석은 팀원이 맡았고, 제가 맡은 부분은 팔 끝의 레이저 홀더 설계와, 화면이 조금만 달라져도 출력이 흔들리는 ACT를 덜 흔들리게 하는 영상 변형 학습이었습니다.
+사람이 리더 팔로 용접 동작을 시연하면 ACT가 따라 배우고, SO-102 팔이 레이저 포인터로 용접선을 따라갑니다. 실제 아크 용접은 하지 않습니다. 원본은 팀 저장소(donghee-ai/irc2026)라 커밋 대부분이 팀원 계정입니다. 텔레옵 시연 수집과 실물 실행과 분석은 팀원이 맡았고, 제가 맡은 부분은 팔 끝의 레이저 홀더 설계와, 화면이 조금만 달라져도 출력이 흔들리는 ACT를 덜 흔들리게 하는 영상 변형 학습이었습니다.
 
 - 레이저 토치 홀더의 첫 출력 세트 7개(SO-101 체결 베이스, 축소 토치 모양의 레이저 홀더 일체형, 서보 레버와 집게 혼 결합부, 레이저 지름 확인 게이지 등)와 v3 초안을 STL로 설계했습니다([hardware/before_laser](https://github.com/gawbi/irc2026-weldbot/tree/main/hardware/before_laser), 제 계정 커밋). 출력해 보니 모터가 용접판에 부딪혀서, 팀원과 아이디어를 나누며 다시 설계한 것이 대회에 쓴 최종 엔드이펙터입니다.
-- 팀원이 실물로 48번 돌린 기록에서 같은 모델이 오전에는 되고 저녁에는 대부분 실패했습니다. 팀원의 분석으로는 출력 차이의 대부분(10.0° 중 8.4°)이 손목 카메라 화면에서 나왔지만 밝기와 색을 맞춰도 0.6°만 바뀌어, 밝기 탓은 아니었습니다(판·지그 고정을 의심, 아직 측정 전).
+- 팀원이 실물로 48번 돌린 기록에서 같은 모델이 오전에는 되고 저녁에는 대부분 실패했습니다. 팀원의 분석으로는 출력 차이의 대부분(10.0° 중 8.4°)이 손목 카메라 화면에서 나왔지만 밝기와 색을 맞춰도 0.6°만 바뀌어, 밝기 탓은 아니었습니다(판과 지그 고정을 의심, 아직 측정 전).
 - 원인을 다 찾지 못한 채, 오프라인에서는 밝기 +20%나 흐림만으로도 오차가 1.5\~1.7배로 커지는 것을 보고 영상 변화 전반에 덜 민감하게 만들기로 했습니다. PC에서 카메라 영상과 시연 에피소드에 밝기, 흐림, 잡음 같은 변형을 넣어 다시 학습했고, 판 자리별로 떼어 둔 검증 시연으로 잰 오프라인 스트레스 시험(16개 조건)에서 가장 나쁜 배율이 ×1.02\~1.05로, 기존 모델들의 ×1.07\~1.68보다 낮았습니다(기존 모델은 오래 학습할수록 배율이 커짐, [docs/ROBUSTNESS.md](https://github.com/gawbi/irc2026-weldbot/blob/main/docs/ROBUSTNESS.md)). 기존 모델은 학습에 쓴 시연으로 잰 값이라 조건이 완전히 같지는 않고, 실물에서 좋아지는지는 아직 비교하지 못했습니다.
 - 다음 계획: 리더 팔 시연은 사람 팔과 관절 구성이 달라 고르지 않았습니다(같은 판 자리에서도 손목 굽힘이 45°까지 차이). 그래서 용접도 자율주행 과제처럼 Isaac Sim 합성 데이터와 도메인 랜덤화, DAgger로 학습해 보려 합니다.
 
@@ -88,7 +88,7 @@
 
 ### 카메라 자율주행 Sim-to-Real ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square)
 
-[track-digital-twin](https://github.com/gawbi/track-digital-twin) · 팀 과제, 교육부 매치업 심화과정 경진대회(로봇 분야) 포스터 부문 최우수상, 실무보고서 부문 우수상
+[track-digital-twin](https://github.com/gawbi/track-digital-twin), 팀 과제, 교육부 매치업 심화과정 경진대회(로봇 분야) 포스터 부문 최우수상, 실무보고서 부문 우수상
 
 팀 과제 중 제가 맡은 부분은 Isaac Sim 디지털 트윈과 Sim-to-Real 진단입니다. 과제는 Raspberry Pi 5 차량이 카메라 한 대로 田자 트랙을 달리며 표지를 읽고 출발점으로 돌아오는 것이고, 최종 차량 소프트웨어와 12월 4일 시연 기록은 팀원 저장소 [AutoMobile](https://github.com/Edwin29/AutoMobile)에 있습니다.
 트랙을 Isaac Sim에 옮겨 놓고 카메라 영상만 보고 운전하는 CNN을 학습했는데, 시뮬레이터에서는 10번 모두 완주한 모델이 실제 트랙에서는 커브 4곳에서 전부 벗어났습니다. 그 차이를 하나씩 찾았습니다.
@@ -102,7 +102,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-light.svg" />
-  <img width="100%" alt="실제 커브 사진에서 모델이 그리는 곡률: 합성 데이터만 0.35, 반사·가혹 합성 0.64, 실제 데이터만 0.78, 사람 운전 0.60" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
+  <img width="100%" alt="실제 커브 사진에서 모델이 그리는 곡률: 합성 데이터만 0.35, 반사, 가혹 합성 0.64, 실제 데이터만 0.78, 사람 운전 0.60" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
 </picture>
 </div>
 
@@ -120,9 +120,9 @@
 
 <a name="haegeum"></a>
 
-### UAV·UGV 센서 변조 탐지 ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
+### UAV, UGV 센서 변조 탐지 ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
 
-[haegeum-addon](https://github.com/gawbi/haegeum-addon) · DAH 2026 국방 AI 해커톤, 팀 해금의 방어 모듈과 공격 시뮬레이션 부분
+[haegeum-addon](https://github.com/gawbi/haegeum-addon), DAH 2026 국방 AI 해커톤, 팀 해금의 방어 모듈과 공격 시뮬레이션 부분
 
 UAV, UGV 센서가 조작됐는지 VAE 재구성 오차로 잡는 ROS2 모듈입니다. 공격을 만드는 에이전트(Red Agent)를 따로 짜서 검증했고, 추론은 [CPU 스레드 1개, batch=1](https://github.com/gawbi/haegeum-addon/blob/main/benchmarks/README.md)에서 p99 0.119ms(UAV), 0.041ms(UGV)였습니다.
 
@@ -159,17 +159,20 @@ PPO를 직접 짜서 CartPole로 확인한 뒤, Isaac Lab에서 Unitree G1의 �
 <br>
 
 <details>
-<summary><b>짧게 만든 것</b> · 해커톤 서비스, MCP 서버, 대회 기록</summary>
+<summary><b>짧게 만든 것</b>: 해커톤 서비스, MCP 서버, 대회 기록</summary>
 <br>
 
 **[한줄회의](https://github.com/gawbi/hanjul)** (2026 DevFest AFK)
 팀원마다 "화요일 오후 빼고 다 돼" 같은 문장 하나만 쓰면 모두 되는 시간이 나오는 회의 시간 잡기입니다. AI는 문장 해석만 하고, 겹치는 시간 계산은 일반 코드가 합니다. 해석 정확도는 아직 재지 않았습니다.
 
-**[알바·근로 권리 도우미 MCP](https://github.com/gawbi/labor-rights-helper-mcp)**
+**[알바, 근로 권리 도우미 MCP](https://github.com/gawbi/labor-rights-helper-mcp)**
 노동법 조문 327개와 판례 30건, 행정해석 59건을 찾아 주고 주휴수당, 퇴직금 같은 금액을 계산하는 MCP 서버입니다. 튜닝에 쓰지 않은 30문항에서 Recall@5가 0.80입니다(어절 BM25만 쓰면 0.10).
 
 **[도로 균열 실링 가상 실험](https://github.com/gawbi/crackseal-sim)** (구리시 정책제안 공모전)
 트럭에 얹은 UR10e가 균열을 메우는 과정을 Isaac Sim에서 따져 보고, 팔이 한 번에 차로 폭의 69%에만 닿는다는 결과로 계획을 고쳤습니다.
+
+**[Isaac Sim 공장과 용접 시뮬레이션](https://github.com/gawbi/fanuc-factory-line)**
+FANUC 로봇으로 가공, 용접, 빈피킹, 출하까지 이어지는 가상 공장 라인([fanuc-factory-line](https://github.com/gawbi/fanuc-factory-line))과, 용접 로봇을 네 가지 이동 베이스에 올려 본 시뮬레이션([weldsim](https://github.com/gawbi/weldsim))입니다. 둘 다 시뮬레이션이고 실물 로봇은 없습니다.
 
 **[SEOUL MICROFACTORY](https://gawbi.github.io/seoul-microfactory/)**
 Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 프로젝트의 소개 사이트입니다. 아직 기획 단계라 수치는 비워 뒀습니다.
@@ -177,7 +180,7 @@ Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 
 </details>
 
 <details>
-<summary><b>이전 프로젝트</b> · AI 생성 리뷰 탐지, 음성 딥페이크 탐지, 공부 기록</summary>
+<summary><b>이전 프로젝트</b>: AI 생성 리뷰 탐지, 음성 딥페이크 탐지, 공부 기록</summary>
 <br>
 
 **[hc-roberta-cross-attention](https://github.com/gawbi/hc-roberta-cross-attention)**
@@ -199,7 +202,7 @@ Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 
 코드를 아직 공개하지 않은 작업입니다.
 
 - **숙련 용접공 위빙 자동화** (산학 과제): 숙련공의 손기술을 로봇이 배워 재현하게 하는 과제입니다. 기업과의 과제라 내용은 공개하기 어렵습니다.
-- **대드론 감시 비전** (시각지능학습 기말 프로젝트): 공개 열화상·가시광 650클립에서 드론, 새, 항공기, 헬기를 구분합니다. DINOv2에 LoRA를 붙여 균형정확도를 0.778에서 0.840으로 올렸고(시드 6개, 정답 궤적 기준), 실제 검출기가 만든 트랙에서는 아직 확인하지 않았습니다. 범위는 탐지, 식별, 추적까지이고 무기 조준이나 요격은 다루지 않습니다.
+- **대드론 감시 비전** (시각지능학습 기말 프로젝트): 공개 열화상과 가시광 650클립에서 드론, 새, 항공기, 헬기를 구분합니다. DINOv2에 LoRA를 붙여 균형정확도를 0.778에서 0.840으로 올렸고(시드 6개, 정답 궤적 기준), 실제 검출기가 만든 트랙에서는 아직 확인하지 않았습니다. 범위는 탐지, 식별, 추적까지이고 무기 조준이나 요격은 다루지 않습니다.
 
 <details>
 <summary>그 밖에 3건</summary>
