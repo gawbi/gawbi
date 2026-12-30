@@ -33,7 +33,7 @@
 - **2026.12** 교육부 매치업 심화과정 경진대회 로봇 분야 **2관왕**(포스터 최우수상, 실무보고서 우수상), [카메라 자율주행](#track), 팀 과제, [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
 - **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전, [Factory HUD](#hackathon)
 - **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위), [큐웬 로봇](#hackathon)
-- **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Track 1 (Codex × Robot Arm) **3위**, [WABBIT](https://github.com/gawbi/dreamrobot), 3인 팀, reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
+- **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Track 1 (Codex × Robot Arm) **3위**, [WABBIT](https://github.com/gawbi/dreamrobot), 3인 팀, [요약 영상(72초)](https://youtu.be/Ler8Z9e_vRE), reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
 - **2026.12** 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가), [로보캐스트](#hackathon), 4인 팀 도플러 팀장
 - **2026.11\~12** **인턴** 퓨처렉스 AI연구소(6주), 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전). [rotor-bin-picking](https://github.com/gawbi/rotor-bin-picking), [lite6-bin-picking](https://github.com/gawbi/lite6-bin-picking)
 
@@ -49,7 +49,7 @@
 
 ### PlugBot: 흔들리는 배에 혼자 충전 플러그 꽂기 ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
 
-[plugbot](https://github.com/gawbi/plugbot), [웹페이지](https://gawbi.github.io/plugbot/), 4인 팀 Land2Sea 팀장, 소프트웨어 전체 담당
+[plugbot](https://github.com/gawbi/plugbot), [웹페이지](https://gawbi.github.io/plugbot/), [요약 영상(72초)](https://youtu.be/O8kFiWqt6co), 4인 팀 Land2Sea 팀장, 소프트웨어 전체 담당
 
 <div align="center">
 <a href="https://github.com/gawbi/plugbot"><img width="100%" alt="왼쪽은 사람 시범으로, 가운데는 시뮬레이터 화면만으로 배운 실물 SO-101이 흔들리는 소켓에 꽂는 장면. 오른쪽은 같은 동작을 Isaac Sim의 UR10e로 옮긴 시각화" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/plugbot-hero.gif" /></a>
@@ -73,7 +73,7 @@
 
 ### 레이저 가상용접 팔 (IRC 2026 매니퓰레이터) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square)
 
-[irc2026-weldbot](https://github.com/gawbi/irc2026-weldbot), [트러블슈팅 기록](https://gawbi.github.io/irc2026-troubleshooting/), 팀 뉴트로 아크, 본선 진출
+[irc2026-weldbot](https://github.com/gawbi/irc2026-weldbot), [트러블슈팅 기록](https://gawbi.github.io/irc2026-troubleshooting/), [요약 영상(69초)](https://youtu.be/ggvddb2XSjA), 팀 뉴트로 아크, 본선 진출
 
 사람이 리더 팔로 용접 동작을 시연하면 ACT가 따라 배우고, SO-102 팔이 레이저 포인터로 용접선을 따라갑니다. 실제 아크 용접은 하지 않습니다. 원본은 팀 저장소(donghee-ai/irc2026)라 커밋 대부분이 팀원 계정입니다. 텔레옵 시연 수집과 실물 실행과 분석은 팀원이 맡았고, 제가 맡은 부분은 팔 끝의 레이저 홀더 설계와, 화면이 조금만 달라져도 출력이 흔들리는 ACT를 덜 흔들리게 하는 영상 변형 학습이었습니다.
 
@@ -112,9 +112,9 @@
 
 ### 12월 해커톤 수상작
 
-- **[Factory HUD](https://github.com/gawbi/rokid-factory-voice)** (Physical AI Hackathon Korea 2위, 개인전): Rokid 안경 음성으로 Agora 대화형 AI, MCP, ROS 2를 거쳐 Isaac Sim 가상 공장 로봇을 움직이는 관제 데모입니다. [시연 영상](https://www.youtube.com/watch?v=1l-4XGiMBTY)
-- **[큐웬 로봇](https://github.com/gawbi/qwen-robot)** (Build with Qwen 해커톤 우수상): 규칙 문서 한 줄을 고치면 재학습 없이 행동이 바뀌는 돌봄 로봇팔입니다. 지시문 20개를 세 번 풀어 58/60, 약통을 잘못 옮기려 한 계획 8건은 모두 코드 검증에서 걸렸습니다(계획 단계의 결과이고 실물 성공률은 재지 않았습니다). 로봇 없이 모의 모드로 도는 테스트 90개를 CI가 돌립니다. [시연 영상](https://www.youtube.com/watch?v=lP3iSZy_QkQ)
-- **[로보캐스트](https://github.com/gawbi/robocast)** (차세대통신 x 융합 창업 아이디어 경진대회 AWS 특별상, 팀장): 기지국이 0.3~1초 뒤의 지연과 끊김을 예보해 로봇이 미리 대비하게 하는 통신 예보입니다. 2초 끊김 시뮬레이션에서 예보를 받으면 성공률이 76.9%에서 98.2%로 올랐습니다(조건당 3,072회). 실제 로봇과 실제 통신망에서는 재지 않았습니다.
+- **[Factory HUD](https://github.com/gawbi/rokid-factory-voice)** (Physical AI Hackathon Korea 2위, 개인전): Rokid 안경 음성으로 Agora 대화형 AI, MCP, ROS 2를 거쳐 Isaac Sim 가상 공장 로봇을 움직이는 관제 데모입니다. [시연 영상](https://www.youtube.com/watch?v=1l-4XGiMBTY), [요약 영상(72초)](https://youtu.be/sJFBdUTT2vU)
+- **[큐웬 로봇](https://github.com/gawbi/qwen-robot)** (Build with Qwen 해커톤 우수상): 규칙 문서 한 줄을 고치면 재학습 없이 행동이 바뀌는 돌봄 로봇팔입니다. 지시문 20개를 세 번 풀어 58/60, 약통을 잘못 옮기려 한 계획 8건은 모두 코드 검증에서 걸렸습니다(계획 단계의 결과이고 실물 성공률은 재지 않았습니다). 로봇 없이 모의 모드로 도는 테스트 90개를 CI가 돌립니다. [시연 영상](https://www.youtube.com/watch?v=lP3iSZy_QkQ), [요약 영상(67초)](https://youtu.be/wo8Mqb1pdJQ)
+- **[로보캐스트](https://github.com/gawbi/robocast)** (차세대통신 x 융합 창업 아이디어 경진대회 AWS 특별상, 팀장): 기지국이 0.3~1초 뒤의 지연과 끊김을 예보해 로봇이 미리 대비하게 하는 통신 예보입니다. 2초 끊김 시뮬레이션에서 예보를 받으면 성공률이 76.9%에서 98.2%로 올랐습니다(조건당 3,072회). 실제 로봇과 실제 통신망에서는 재지 않았습니다. [요약 영상(72초)](https://youtu.be/i_Rzb7Ia3CI)
 
 <br>
 
@@ -163,13 +163,13 @@ PPO를 직접 짜서 CartPole로 확인한 뒤, Isaac Lab에서 Unitree G1의 �
 <br>
 
 **[한줄회의](https://github.com/gawbi/hanjul)** (2026 DevFest AFK)
-팀원마다 "화요일 오후 빼고 다 돼" 같은 문장 하나만 쓰면 모두 되는 시간이 나오는 회의 시간 잡기입니다. AI는 문장 해석만 하고, 겹치는 시간 계산은 일반 코드가 합니다. 해석 정확도는 아직 재지 않았습니다.
+팀원마다 "화요일 오후 빼고 다 돼" 같은 문장 하나만 쓰면 모두 되는 시간이 나오는 회의 시간 잡기입니다. AI는 문장 해석만 하고, 겹치는 시간 계산은 일반 코드가 합니다. 해석 정확도는 아직 재지 않았습니다. [요약 영상(69초)](https://youtu.be/M5NCC5k0N-Q)
 
 **[알바, 근로 권리 도우미 MCP](https://github.com/gawbi/labor-rights-helper-mcp)**
 노동법 조문 327개와 판례 30건, 행정해석 59건을 찾아 주고 주휴수당, 퇴직금 같은 금액을 계산하는 MCP 서버입니다. 튜닝에 쓰지 않은 30문항에서 Recall@5가 0.80입니다(어절 BM25만 쓰면 0.10).
 
 **[도로 균열 실링 가상 실험](https://github.com/gawbi/crackseal-sim)** (구리시 정책제안 공모전)
-트럭에 얹은 UR10e가 균열을 메우는 과정을 Isaac Sim에서 따져 보고, 팔이 한 번에 차로 폭의 69%에만 닿는다는 결과로 계획을 고쳤습니다.
+트럭에 얹은 UR10e가 균열을 메우는 과정을 Isaac Sim에서 따져 보고, 팔이 한 번에 차로 폭의 69%에만 닿는다는 결과로 계획을 고쳤습니다. [요약 영상(52초)](https://youtu.be/AqsKZ_4jKtI)
 
 **[Isaac Sim 공장과 용접 시뮬레이션](https://github.com/gawbi/fanuc-factory-line)**
 FANUC 로봇으로 가공, 용접, 빈피킹, 출하까지 이어지는 가상 공장 라인([fanuc-factory-line](https://github.com/gawbi/fanuc-factory-line))과, 용접 로봇을 네 가지 이동 베이스에 올려 본 시뮬레이션([weldsim](https://github.com/gawbi/weldsim))입니다. 둘 다 시뮬레이션이고 실물 로봇은 없습니다.
