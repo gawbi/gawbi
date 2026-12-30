@@ -186,7 +186,7 @@ Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 
 **[voice-deepfake-detection](https://github.com/gawbi/voice-deepfake-detection)**
 멜 스펙트로그램과 웨이블릿 스칼로그램을 두 채널로 넣은 ResNet-18입니다(해커톤). EER이 5.50%에서 3.80%로 내려갔지만 두 실험의 입력 길이와 배치가 달라서, 웨이블릿 덕분이라고는 쓰지 않았습니다.
 
-그 밖에 [MENDAI](https://github.com/gawbi/MENDAI)(운동화 손상 탐지, 팀), [robotics-from-scratch](https://github.com/gawbi/robotics-from-scratch)(2링크 팔 기구학 공부), [robotics-roadmap](https://gawbi.github.io/robotics-roadmap/#/me)(로보틱스 공부 기록 사이트), [legacy-archive](https://github.com/gawbi/legacy-archive)(2020년 C/C++ 수업 코드)가 있습니다.
+그 밖에 [MENDAI](https://github.com/gawbi/MENDAI)(운동화 손상 탐지, 팀), [robotics-roadmap](https://gawbi.github.io/robotics-roadmap/#/me)(로보틱스 공부 기록 사이트)가 있습니다.
 
 </details>
 
