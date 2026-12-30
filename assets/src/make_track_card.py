@@ -16,9 +16,9 @@ MONO = "ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace"
 SANS = "ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Helvetica,Arial,sans-serif"
 
 ROWS = [
-    ("합성 데이터만", "A · lane-v4b", 0.35, "a", "실차 커브 4곳 모두 이탈"),
-    ("반사·가혹 합성", "A5b · lane-v5b", 0.64, "b", "CNN 단독 실차 시험 없음"),
-    ("실제 데이터만", "B · 6,393장", 0.78, "c", "실차 반사 구간에서 이탈"),
+    ("합성 데이터만", "A (lane-v4b)", 0.35, "a", "실차 커브 4곳 모두 이탈"),
+    ("반사, 가혹 합성", "A5b (lane-v5b)", 0.64, "b", "CNN 단독 실차 시험 없음"),
+    ("실제 데이터만", "B (6,393장)", 0.78, "c", "실차 반사 구간에서 이탈"),
 ]
 HUMAN = 0.60
 X0, XW, VMAX = 360, 560, 1.0   # bar origin, width for VMAX
@@ -31,11 +31,11 @@ def build(theme):
          f'aria-label="커브 곡률: 합성만 0.35, 반사 가혹 합성 0.64, 실제만 0.78, 사람 0.60">']
     o.append(f'<rect width="{W}" height="{H}" fill="{t["bg"]}"/>')
     o.append(f'<text x="62" y="52" font-family="{MONO}" font-size="12" letter-spacing="2.4" fill="{t["muted"]}">'
-             f'ISAAC SIM &#8594; RASPBERRY PI 5 &#183; CAMERA-ONLY CNN</text>')
+             f'ISAAC SIM TO RASPBERRY PI 5, CAMERA-ONLY CNN</text>')
     o.append(f'<text x="62" y="86" font-family="{SANS}" font-size="25" font-weight="700" fill="{t["text"]}">'
              f'시뮬레이터에서만 배운 차는 커브에서 덜 꺾었다</text>')
     o.append(f'<text x="62" y="114" font-family="{SANS}" font-size="14" fill="{t["sub"]}">'
-             f'곡률 = 회전 &#247; 전진 &#183; 실제 검증 세션의 커브 사진 581장, 중앙값 &#183; 사진 기준 오프라인 값</text>')
+             f'곡률 = 회전 &#247; 전진. 실제 검증 세션의 커브 사진 581장에서 잰 중앙값 (사진으로 잰 오프라인 값)</text>')
     o.append(f'<rect x="46" y="136" width="1108" height="178" rx="10" fill="{t["panel"]}" stroke="{t["border"]}"/>')
 
     y = 182

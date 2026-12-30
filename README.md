@@ -5,45 +5,67 @@
   <img width="100%" alt="김광빈, 로봇 학습과 Sim-to-Real" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/banner-dark.svg" />
 </picture>
 
-<sub>Robot learning for the factory floor: Isaac Sim / MuJoCo digital twins, ACT imitation learning on real arms, and finding out why sim-trained policies fail on hardware. Second track: defense AI. Results are tagged REAL / SIM / DATASET.</sub>
+<sub>Robot learning for the factory floor: ACT imitation learning on a real arm, Isaac Sim / MuJoCo digital twins, and finding out why sim-trained policies fail on hardware. Second track: defense AI. Results are tagged REAL / SIM / DATASET.</sub>
 </div>
 
 <br>
 
-**AI 네이티브 인재가 로봇으로 현장 문제를 풉니다.**
+실물 로봇팔에 모방학습 정책을 학습시켜 돌리고, 시뮬레이터에서 되던 것이 실물에서 왜 안 되는지를 숫자로 찾습니다.
 
-김광빈, 한성대학교 빅데이터트랙/AI응용학과(2027년 8월 졸업 예정). 지원 분야는 **제조 현장 로봇 학습**(Sim-to-Real: 용접, 빈피킹, 조립)이고, 두 번째 분야는 방산과 감시 AI입니다.
-
-| 분야 | 대표 결과 | 검증 |
-|---|---|---|
-| **로봇 학습** | [PlugBot](#plugbot): SO-101 팔이 흔들리는 갑판에서 실물로 꽂기. 사람 시범으로 배워 20/20, 시뮬레이터 화면만으로 배워 19/20 (시도마다 판정 파일, 95% 하한 84%, 76%) | ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
-| **용접 로봇** | [레이저 가상용접 팔](#weldbot): 제 몫은 레이저 홀더 설계(출력해 실물 시험), ACT 영상 변형 재학습(오프라인 검증, 실물 비교 전)<br><sub>팀 과제, IRC 2026 본선 진출</sub> | ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) |
-| **Sim-to-Real** | [카메라 자율주행](#track) (팀 과제): 시뮬레이터 10/10 완주 모델이 실차 커브 4곳에서 모두 이탈. 원인을 반사, 바퀴 회전(효율 0.43), 곡률(0.35 → 0.64, 사람 운전 0.60)로 하나씩 측정. 고친 모델은 실차 미시험 | ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
-| **방산, 감시 AI**<br><sub>두 번째 분야</sub> | [대드론 감시 비전](https://github.com/gawbi/cuas-vision) (데이터셋 평가), [UAV, UGV 센서 변조 탐지](#haegeum) (합성 데이터) | ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) |
-
-시간의 한계는 AI로 돌파하고, 기술의 한계는 직접 들이받아 뚫어냅니다.
-
-포트폴리오: [gawbi.github.io/lab](https://gawbi.github.io/lab/)
+김광빈, 한성대학교 빅데이터트랙/AI응용학과(2027년 8월 졸업 예정). 지원 분야는 제조 현장 로봇 학습(Sim-to-Real: [용접](#weldbot), [빈피킹](#binpicking), [조립](#plugbot))입니다. 피지컬 AI 직무로는 시범 수집부터 정책 학습, 시뮬레이션, 실물 평가까지 이어지는 일을 하려 하고, 단계마다 직접 해 본 것을 [아래](#stages)에 적었습니다. 두 번째 분야는 방산과 감시 AI입니다([센서 변조 탐지](#haegeum), [대드론 감시 비전](https://github.com/gawbi/cuas-vision)).
 
 <br>
 
-### 수상과 경력
+## 대표 결과
 
-- **2026.11** 동남권 멀티도메인 모빌리티 비즈니스 해커톤 **본선 우수상(공동 2위, 107팀)**, 부산테크노파크원장상, [PlugBot](#plugbot), 팀장
-- **2026.12** 교육부 매치업 심화과정 경진대회 로봇 분야 **2관왕**(포스터 최우수상, 실무보고서 우수상), [카메라 자율주행](#track), 팀 과제, [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
-- **2026.12** [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 개인전, [Factory HUD](#hackathon)
-- **2026.12** Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위), [큐웬 로봇](#hackathon)
-- **2026.12** [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Track 1 (Codex × Robot Arm) **3위**, [WABBIT](https://github.com/gawbi/dreamrobot), 3인 팀, [요약 영상(72초)](https://youtu.be/Ler8Z9e_vRE), reBot RS 로봇팔로 카메라 물체 인식 Pick & Place 실물 성공
-- **2026.12** 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가), [로보캐스트](#hackathon), 4인 팀 도플러 팀장
-- **2026.11\~12** **인턴** 퓨처렉스 AI연구소(6주), 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전). [rotor-bin-picking](https://github.com/gawbi/rotor-bin-picking), [lite6-bin-picking](https://github.com/gawbi/lite6-bin-picking)
+<div align="center">
+<a href="https://github.com/gawbi/plugbot"><img width="100%" alt="왼쪽은 사람 시범으로, 가운데는 시뮬레이터 화면만으로 배운 실물 SO-101이 흔들리는 소켓에 꽂는 장면. 오른쪽은 같은 동작을 Isaac Sim의 UR10e로 옮긴 시각화" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/plugbot-hero.gif" /></a>
 
-<br>
+<sub>PlugBot의 실물 로봇팔입니다. 왼쪽은 사람 시범으로, 가운데는 시뮬레이터 화면만으로 배운 정책이 흔들리는 소켓에 꽂는 장면이고, 오른쪽은 같은 동작을 Isaac Sim의 UR10e로 옮긴 시각화입니다.</sub>
+</div>
 
-'로컬 미니멈(Local Minimum)에 빠진 건 아닌지', '보상 해킹(Reward Hacking)이 발생한 건 아닌지' AI의 결과물을 누구보다 날카롭게 의심합니다. 그래서 아래 숫자마다 시뮬레이션인지 실차인지, 어디까지 확인했는지 같이 적었습니다.
+- **[PlugBot](#plugbot)** ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square)<br>
+  값싼 오픈소스 로봇팔 SO-101이 흔들리는 갑판의 소켓에 충전 플러그를 꽂습니다. 사람 시범으로 배운 ACT 정책은 59번 실행해 판정을 남긴 47번을 모두 꽂았고, 같은 시범을 Isaac Sim에서 다시 그린 화면만으로 배운 정책은 40번 중 39번 꽂았습니다. 해커톤 107팀 중 공동 2위였습니다.<br>
+  [요약 영상(72초)](https://youtu.be/O8kFiWqt6co), [저장소](https://github.com/gawbi/plugbot), [웹페이지](https://gawbi.github.io/plugbot/)
+- **[카메라 자율주행](#track)** ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square)<br>
+  Isaac Sim에서 10번 모두 완주한 주행 모델이 실제 트랙에서는 커브 네 곳에서 전부 벗어났습니다. 그 까닭을 커브 곡률(모델 0.35, 사람 운전 0.60)과 바퀴 회전 효율(실측 0.43)로 재서 찾았고, 합성 데이터만으로 곡률을 0.64까지 맞췄습니다(실제 커브 사진으로 잰 값). 팀 과제이고 제 몫은 디지털 트윈과 원인 진단입니다.<br>
+  [팀 차량의 실차 영상](https://github.com/gawbi/track-digital-twin/releases/tag/real-car-videos), [저장소](https://github.com/gawbi/track-digital-twin)
+- **[큐웬 로봇](#hackathon)**<br>
+  말로 시키면 규칙 문서를 찾아 읽고 계획을 세워 약통을 옮기는 실물 로봇팔입니다. 지시문 20개를 세 번 풀어 60건 중 58건의 계획이 맞았고, 약통을 잘못 옮기려 한 계획 8건은 모두 코드 검증에서 걸렸습니다. 계획 단계의 숫자이고 실물 성공률은 재지 못했습니다. 해커톤 400명 중 최종 3위였습니다.<br>
+  [요약 영상(67초)](https://youtu.be/wo8Mqb1pdJQ), [저장소](https://github.com/gawbi/qwen-robot)
 
 ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) 실물 로봇 &nbsp; ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) 시뮬레이션 &nbsp; ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) 데이터셋 평가
 
+포트폴리오 사이트는 [gawbi.github.io/lab](https://gawbi.github.io/lab/)이고, 수상 내역과 인턴 경력은 [아래](#awards)에 있습니다.
+
 <br>
+
+<a name="stages"></a>
+
+## 단계별로 직접 해 본 것
+
+로봇 학습 과제가 시범 수집에서 실물 평가까지 가는 단계마다 직접 해 본 것입니다. 해 보지 않은 단계는 적지 않았습니다.
+
+- **시범 수집과 원격조종**<br>
+  SO-101 리더 팔과 팔로워 팔로 꽂기 시범 134개를 녹화했습니다(정지 소켓 94개, 흔들림 갑판 40개). 녹화 화면과 성공 판정 버튼을 만들어 썼고, 작은 리더 팔로 Isaac Sim 안의 UR10e를 움직이는 원격조종도 붙여 봤습니다. [plugbot/act](https://github.com/gawbi/plugbot/tree/main/act)
+- **모방학습**<br>
+  LeRobot ACT를 실물 시범으로 한 번, 같은 시범을 Isaac Sim에서 다시 그린 화면만으로 한 번 학습시켜 둘 다 실물 팔에서 돌렸습니다. 자율주행에서는 가상 교사 주행과 사람의 키보드 주행을 따라 하는 차선 CNN을 학습했습니다. [PlugBot](#plugbot), [카메라 자율주행](#track)
+- **강화학습 (시뮬레이션)**<br>
+  Isaac Lab에서 Unitree G1의 평지 보행을 RSL-RL PPO로 학습하고, 보상 항목 하나를 끄는 실험을 했습니다. PPO는 따로 직접 구현해 CartPole로 확인했습니다. [robotics-rl-study](https://github.com/gawbi/robotics-rl-study)
+- **시뮬레이션과 디지털 트윈**<br>
+  Isaac Sim에 포토박스와 田자 트랙, FANUC 빈피킹 셀을 옮겨 만들고, 조명과 재질, 카메라 위치를 바꿔 가며 학습용 화면을 렌더했습니다. 흔들리는 소켓에 언제 꽂을지는 MuJoCo로 실험했습니다. [plugbot/isaac](https://github.com/gawbi/plugbot/tree/main/isaac), [track-digital-twin](https://github.com/gawbi/track-digital-twin), [rotor-bin-picking](https://github.com/gawbi/rotor-bin-picking)
+- **Sim-to-Real 원인 진단**<br>
+  트윈으로 배운 팔이 늘 같은 쪽으로 5 mm 빗나가는 것을 보고 가상 카메라가 어긋난 것을 찾았습니다. 시뮬레이터에서 완주하던 차가 실차 커브에서 벗어나는 까닭은 곡률과 바퀴 회전 효율로 쟀습니다. [PlugBot](#plugbot), [카메라 자율주행](#track)
+- **평가와 통계**<br>
+  성공률에는 Wilson 95% 신뢰구간을 붙였습니다. 실물 두 정책은 Fisher 정확 검정으로, 시뮬레이션은 같은 시드끼리 짝지어 McNemar 검정으로 비교했습니다. 판정 기록이 없는 실행은 성공으로 세지 않았습니다. [plugbot/tools/research](https://github.com/gawbi/plugbot/tree/main/tools/research)
+- **실물 배포**<br>
+  ACT 정책을 실물 SO-101에서 돌렸고, 1 MB짜리 ONNX 차선 모델을 Raspberry Pi 5 실차에 올렸습니다(촬영에서 모터까지 지연 중앙값 34~38 ms). [검증 기록](https://github.com/gawbi/track-digital-twin/blob/main/docs/validation.md)
+- **하드웨어 문제 해결**<br>
+  팔이 전류를 당길 때마다 USB 허브가 리셋되던 것, 그리퍼 서보가 과부하로 꺼지던 것, 카메라가 몇 시간에 걸쳐 돌아간 것(화면에서 52 px)을 찾아 고쳤습니다. 플러그를 앞으로 내미는 그리퍼 덮개는 CAD로 설계해 출력했습니다. 원인과 해결을 적은 기록이 19건 있습니다. [문제 기록](https://github.com/gawbi/plugbot/blob/main/docs/troubleshooting.md)
+
+<br>
+
+## 과제별 기록
 
 <a name="plugbot"></a>
 
@@ -51,21 +73,56 @@
 
 [plugbot](https://github.com/gawbi/plugbot), [웹페이지](https://gawbi.github.io/plugbot/), [요약 영상(72초)](https://youtu.be/O8kFiWqt6co), 4인 팀 Land2Sea 팀장, 소프트웨어 전체 담당
 
+플러그를 소켓에 맞춰 꽂는 삽입 작업(peg-in-hole)을, 대상이 계속 움직이는 조건에서 로봇팔에 학습시킨 과제입니다. 배는 부두에 묶여 있어도 파도 때문에 계속 움직여서, 육상전원 케이블은 아직 사람이 직접 연결합니다. 값싼 오픈소스 로봇팔 SO-101에 사람이 원격조종으로 시범 134개를 보여 ACT 정책을 학습시켰고, 그 가운데 정지 소켓 시범 69개의 관절 값을 Isaac Sim 디지털 트윈에서 다시 재생해 그린 화면만으로도 학습시켰습니다(실물 사진은 한 장도 쓰지 않았습니다). 두 정책 모두 2026년 11월 9~10일 부산에서 오사카로 가는 페리 안에서, 정지 소켓과 모터로 흔드는 갑판에 실물로 시험했습니다.
+
+| 학습 데이터 | 정지 소켓 | 흔들림 갑판 | 합계 | 95% 하한 |
+|---|---|---|---|---|
+| 사람 원격조종 시범 | 20 / 20 | 27 / 27 | 47 / 47 | 92% |
+| Isaac Sim 트윈 화면만 | 20 / 20 | 19 / 20 | 39 / 40 | 87% |
+
+- 사람 시범 정책은 모두 59번 실행했고, 판정을 남긴 47번은 전부 꽂았습니다. 나머지 12번은 판정 버튼을 누르지 않아 성공인지 실패인지 기록에 없어서 세지 않았습니다. 판정은 제가 녹화 화면을 보고 했고 눈가림은 없었습니다. 트윈 정책 40번 가운데 14번(유일한 실패 포함)은 다른 노트북에서 잰 것이라 저장소에는 합계만 있습니다.
+- 표의 하한은 Wilson 95% 신뢰구간의 아래 끝입니다. 47번을 모두 꽂아도 말할 수 있는 것은 성공률 92% 이상이라는 정도이고, 칸별로는 20/20이 84%, 27/27이 88%, 19/20이 76% 이상입니다. 두 정책의 차이는 Fisher 정확 검정에서 p = 0.46이라 이 횟수로는 가리지 못했습니다.
+- 트윈으로 배운 모델은 처음에 소켓 오른쪽 아래 약 5 mm에 플러그를 박고 멈췄습니다. 짧게 학습한 체크포인트(5천, 7,500 스텝)는 한 번씩 꽂았는데 1만 스텝부터는 매번 같은 자리였습니다(현장에서 본 것이고 판정 기록은 없습니다). 무작위 실수라면 방향이 늘 같을 리 없어서 가상 카메라를 의심했고, 후보 카메라를 실물 화면 옆에 나란히 렌더해 맞춘 뒤 다시 학습하자 꽂았습니다. 이때 카메라 보정과 학습 길이(1천 스텝)가 같이 바뀌어서, 대회 뒤 학습 길이를 같게 두고 따로 비교했습니다. 보정한 쪽이 시드 3개 모두 사람 시범에 더 가까웠습니다(1초 뒤 핀 끝 오차 40.2 mm 대 45.6 mm, 오프라인).
+- 꽂는 시점은 MuJoCo에서 따로 실험했습니다. 0.3초 뒤 소켓 위치를 예측해 꽂으면 6 cm 파도에서 88%, 지금 보이는 위치를 따라가면 46%였습니다(같은 파도 100번). 같은 실험을 Isaac Sim 물리로 옮기면 따라가기도 100%가 나와 재현되지 않았고, 원인은 아직 모릅니다. 이 예측 제어기는 실물 정책에 붙이지 않았습니다. MuJoCo는 3.17.0으로 고정했고, 푸시할 때마다 CI가 30번짜리 6 cm 결과표를 다시 돌려 그대로 나오는지 확인합니다(4.2.0에서는 같은 시드인데 따라가기가 15번에서 21번 성공으로 달라져, 접촉 계산에 민감한 숫자라는 것도 저장소에 적었습니다).
+
 <div align="center">
-<a href="https://github.com/gawbi/plugbot"><img width="100%" alt="왼쪽은 사람 시범으로, 가운데는 시뮬레이터 화면만으로 배운 실물 SO-101이 흔들리는 소켓에 꽂는 장면. 오른쪽은 같은 동작을 Isaac Sim의 UR10e로 옮긴 시각화" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/plugbot-hero.gif" /></a>
+<a href="https://github.com/gawbi/plugbot"><img width="100%" alt="꽂힌 자세에서 본 실물 카메라 화면과 Isaac Sim 트윈 화면 비교" src="https://raw.githubusercontent.com/gawbi/plugbot/main/outputs/twin_vs_real.png" /></a>
 </div>
 
-플러그를 소켓에 맞춰 꽂는 삽입 작업을, 대상이 계속 움직이는 조건에서 로봇팔에 학습시킨 과제입니다. 배는 부두에 묶여 있어도 파도 때문에 계속 움직여서, 육상전원 케이블은 아직 사람이 직접 연결합니다. 값싼 SO-101 로봇팔에 사람이 원격조종으로 시범을 보여 ACT 정책을 학습시켰고, 같은 시범을 Isaac Sim 디지털 트윈에서 다시 그린 화면만으로도 학습시켰습니다. 배 위에서 정지 소켓과 흔들림 갑판에 각각 20번씩 실물로 시험했습니다. 매 시도를 사람이 녹화 화면에서 성공이나 실패로 판정했고, 판정마다 기록 파일(`result.json`)이 남습니다.
+<br>
 
-| 학습 데이터 | 정지 소켓 | 흔들림 갑판 |
-|---|---|---|
-| 사람 원격조종 시범 | 20 / 20 | 20 / 20 |
-| Isaac Sim 트윈 화면만 | 20 / 20 | 19 / 20 |
+<a name="track"></a>
 
-- 20번 모두 꽂아도 95% 신뢰수준에서 성공률 84% 이상이라는 정도까지만 말할 수 있습니다(19/20이면 76% 이상). 두 정책의 차이도 40번씩으로는 가리지 못했습니다.
-- 트윈으로 배운 모델이 매번 소켓 오른쪽 아래 5 mm에 박혔습니다(현장에서 본 것이고 판정 파일은 없습니다). 무작위 실수라면 방향이 늘 같을 리 없어서 가상 카메라를 의심했고, 후보 카메라를 실물 화면 옆에 나란히 렌더해 맞춘 뒤 다시 학습하자 꽂았습니다. 이때 카메라 보정과 학습 길이(1천 스텝)가 같이 바뀌어서, 대회 뒤 학습 길이를 같게 두고 따로 비교했습니다. 보정한 쪽이 시드 3개 모두 사람 시범에 더 가까웠습니다(1초 뒤 핀 끝 오차 40.2 mm 대 45.6 mm, 오프라인).
-- MuJoCo에서 0.3초 뒤 소켓 위치를 예측해 꽂으면 6 cm 파도에서 88%, 지금 보이는 위치를 따라가면 46%였습니다(같은 파도 100번). 같은 실험을 Isaac Sim 물리로 옮기면 따라가기도 100%가 나와 재현되지 않았고, 원인은 아직 모릅니다. 이 예측 제어기는 실물 정책에 붙이지 않았습니다. MuJoCo 결과표는 버전을 3.17.0으로 고정해 CI가 푸시마다 다시 돌려 확인합니다(4.2.0에서는 같은 시드의 30번짜리 결과표에서 따라가기가 15번에서 21번 성공으로 달라져, 접촉 계산에 민감한 숫자라는 것도 저장소에 적었습니다).
-- 코드는 AI 코딩 에이전트와 같이 짰습니다. 무엇을 만들지, 실험을 어떻게 할지, 무엇을 성공으로 칠지는 제가 정했고 하드웨어 디버깅도 직접 했습니다. 에이전트가 내놓은 숫자와 해석은 기록 파일과 대조해 틀린 것을 버렸습니다.
+### 카메라 자율주행 Sim-to-Real ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square)
+
+[track-digital-twin](https://github.com/gawbi/track-digital-twin), [팀 차량의 실차 영상](https://github.com/gawbi/track-digital-twin/releases/tag/real-car-videos), 팀 과제, 광운대학교 매치업 심화과정 경진대회 포스터 부문 최우수상, 실무보고서 부문 우수상
+
+팀 과제 중 제가 맡은 부분은 Isaac Sim 디지털 트윈과 Sim-to-Real 진단입니다. 과제는 Raspberry Pi 5 차량이 카메라 한 대로 田자 트랙을 달리며 표지를 읽고 출발점으로 돌아오는 것이고, 최종 차량 소프트웨어와 12월 4일 시연 기록은 팀원 저장소 [AutoMobile](https://github.com/Edwin29/AutoMobile)에 있습니다.
+트랙을 Isaac Sim에 옮겨 놓고 카메라 영상만 보고 운전하는 CNN을 학습했는데, 시뮬레이터에서는 10번 모두 완주한 모델이 실제 트랙에서는 커브 4곳에서 전부 벗어났습니다. 그 차이를 하나씩 찾았습니다.
+
+- 합성 데이터만으로 배운 모델은 바깥 커브 네 곳에서 모두 곧장 나갔습니다. 실제 주행 데이터로 배운 두 모델은 큰길 커브를 돌았지만 조명이 매트에 비치는 구간과 좁은 도로에서 벗어났습니다. 합성 모델에 반사, 밝기, 모터 차이를 넣으면 시뮬레이터에서도 5번 모두 1 m 안에서 이탈했습니다.
+- 시뮬레이터(PhysX)의 바퀴는 전진하면서 꺾을 때 명령한 회전의 3~9%만 냈습니다(제자리 회전은 약 40%). 실차에서 잰 회전 효율(0.43)을 넣은 운동학 스키드 모델로 바꿨습니다.
+- 처음에는 회전 값만 보고 "세 모델 모두 사람의 절반만 꺾는다"고 판단했다가, 차가 그리는 곡률(회전 ÷ 전진)로 다시 보고 바로잡았습니다. 덜 꺾는 건 합성 데이터만 쓴 모델 하나였고(0.35, 사람 운전 0.60), 반사와 가혹 조건을 넣은 합성 데이터로 다시 학습하자(A5b) 0.64가 됐습니다. 실제 커브 사진 581장으로 잰 오프라인 값입니다. 반사, 밝기, 모터 차이를 한꺼번에 넣은 가혹 조건은 아직 5번 모두 실패합니다.
+- 최종 시연 차량은 팀원이 A5b 가중치에서 출발해 자체 시뮬레이터에서 DAgger로 다시 학습한 모델로 달렸고, A5b는 그 최종 비교의 [기준 모델](https://github.com/Edwin29/AutoMobile/blob/main/lab/cnn_finetune/results/DAGGER_REPORT.md)로 쓰였습니다. A5b를 차선 모델로 넣은 실차 기록은 67개입니다(11월 14일부터 12월 1일). 그중 3개는 바퀴를 돌리지 않은 시험이고, 5개가 출발점 복귀로 끝났으며 48개는 사람이 중간에 멈췄습니다. 지도 정합과 교차로 판단을 함께 쓴 주행이라 CNN만의 성적은 아니고, A5b만으로 달린 실차 시험은 없습니다.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-light.svg" />
+  <img width="100%" alt="실제 커브 사진에서 모델이 그리는 곡률: 합성 데이터만 0.35, 반사, 가혹 합성 0.64, 실제 데이터만 0.78, 사람 운전 0.60" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
+</picture>
+</div>
+
+<br>
+
+<a name="hackathon"></a>
+
+### 12월 해커톤 수상작
+
+- **[큐웬 로봇](https://github.com/gawbi/qwen-robot)** (Build with Qwen: AutoRAG Hackathon 아이디어 트랙 우수상): "나 할머니야, 아침약 줘"라고 말하면 사람과 시간대에 맞는 약통을 꺼내 그 사람의 바구니에 넣는 돌봄 로봇팔입니다. 누가 언제 어떤 약통을 받는지는 로봇이 학습한 것이 아니라 규칙 문서에 적혀 있어서, 문서 한 줄을 고치면 재학습 없이 행동이 바뀝니다. 지시문 20개를 세 번 풀어 58/60이 맞았고, 약통을 잘못 옮기려 한 계획 8건은 모두 코드 검증에서 걸렸습니다(계획 단계의 결과이고 실물 성공률은 재지 않았습니다). 팔은 학습된 정책 없이 리더 팔로 기록해 둔 자세 사이를 움직입니다. 로봇 없이 모의 모드로 도는 테스트 90개를 CI가 돌립니다. [시연 영상](https://www.youtube.com/watch?v=lP3iSZy_QkQ), [요약 영상(67초)](https://youtu.be/wo8Mqb1pdJQ)
+- **[Factory HUD](https://github.com/gawbi/rokid-factory-voice)** (Physical AI Hackathon Korea 2위, 최대 4인 팀전에 1인 출전): Rokid 안경 음성으로 Agora 대화형 AI, MCP, ROS 2를 거쳐 Isaac Sim 가상 공장 로봇을 움직이는 관제 데모입니다. [시연 영상](https://www.youtube.com/watch?v=1l-4XGiMBTY), [요약 영상(72초)](https://youtu.be/sJFBdUTT2vU)
+- **[WABBIT](https://github.com/gawbi/dreamrobot)** (Ralphthon Physical Track 1 3위, 3인 팀): 주문한 물건을 집어 상자에 담는 로봇팔입니다. 대회 당일 실물 팔(reBot B601-RS)로 인형을 집어 상자에 넣는 데 두 번 성공했습니다. 이 두 번은 단계마다 카메라 사진을 보고 코딩 에이전트(Codex)가 다음 목표를 정하는 방식이었고, 집은 물건이 맞는지 확인하는 단계는 실물로 돌리지 못했습니다. [요약 영상(72초)](https://youtu.be/Ler8Z9e_vRE)
+- **[로보캐스트](https://github.com/gawbi/robocast)** (차세대통신 x 융합 창업 아이디어 경진대회 AWS 특별상, 팀장): 기지국이 0.3~1초 뒤의 지연과 끊김을 예보해 로봇이 미리 대비하게 하는 통신 예보입니다. 2초 끊김 시뮬레이션에서, 로봇 안의 작은 AI를 깨우는 데 1.5초가 걸린다고 가정하면 예보를 받을 때 성공률이 76.9%에서 98.2%로 올랐습니다(조건당 3,072회). 이 조건은 결과를 본 뒤에 더한 것이고, 미리 정해 둔 0.5초 조건에서는 예보가 있든 없든 차이가 없었습니다. 예보 모델은 만들지 않고 정확도를 가정했으며, 실제 로봇과 실제 통신망에서는 재지 않았습니다. [요약 영상(72초)](https://youtu.be/i_Rzb7Ia3CI)
 
 <br>
 
@@ -84,51 +141,14 @@
 
 <br>
 
-<a name="track"></a>
+<a name="binpicking"></a>
 
-### 카메라 자율주행 Sim-to-Real ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square)
+### 빈피킹 셀 시뮬레이션 (인턴 과제) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
 
-[track-digital-twin](https://github.com/gawbi/track-digital-twin), 팀 과제, 교육부 매치업 심화과정 경진대회(로봇 분야) 포스터 부문 최우수상, 실무보고서 부문 우수상
+[rotor-bin-picking](https://github.com/gawbi/rotor-bin-picking), [lite6-bin-picking](https://github.com/gawbi/lite6-bin-picking)
 
-팀 과제 중 제가 맡은 부분은 Isaac Sim 디지털 트윈과 Sim-to-Real 진단입니다. 과제는 Raspberry Pi 5 차량이 카메라 한 대로 田자 트랙을 달리며 표지를 읽고 출발점으로 돌아오는 것이고, 최종 차량 소프트웨어와 12월 4일 시연 기록은 팀원 저장소 [AutoMobile](https://github.com/Edwin29/AutoMobile)에 있습니다.
-트랙을 Isaac Sim에 옮겨 놓고 카메라 영상만 보고 운전하는 CNN을 학습했는데, 시뮬레이터에서는 10번 모두 완주한 모델이 실제 트랙에서는 커브 4곳에서 전부 벗어났습니다. 그 차이를 하나씩 찾았습니다.
-
-- 실차가 벗어난 곳은 모두 조명이 매트에 반사되는 모서리였습니다. 같은 모델에 반사, 밝기, 모터 차이를 넣으면 시뮬레이터에서도 5번 모두 1m 안에서 이탈했습니다.
-- 시뮬레이터의 바퀴는 제자리 회전을 명령의 3~9%밖에 재현하지 못했습니다. 실차에서 잰 회전 효율(0.43)로 스키드 조향 모델을 다시 만들었습니다.
-- 처음에는 회전 값만 보고 "세 모델 모두 사람의 절반만 꺾는다"고 판단했다가, 차가 그리는 곡률(회전 ÷ 전진)로 다시 보고 바로잡았습니다. 덜 꺾는 건 합성 데이터만 쓴 모델 하나였고, 반사와 가혹 조건을 넣은 합성 데이터로 다시 학습하자(A5b) 커브 곡률은 사람과 비슷해졌습니다. 다만 반사, 밝기, 모터 차이를 한꺼번에 넣은 가혹 조건은 아직 5번 모두 실패합니다.
-- 최종 시연 차량은 팀원이 자체 시뮬레이터에서 DAgger로 학습한 모델로 달렸고, A5b는 그 최종 비교의 [기준 모델](https://github.com/Edwin29/AutoMobile/blob/main/lab/cnn_finetune/results/DAGGER_REPORT.md)로 쓰였습니다. 그 전에 A5b를 차선 모델로 넣은 실차 주행도 67회 기록돼 있고, 5회가 출발점 복귀로 끝났습니다(지도 정합과 교차로 판단을 함께 쓴 주행). A5b만으로 달린 실차 기록은 없습니다.
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-light.svg" />
-  <img width="100%" alt="실제 커브 사진에서 모델이 그리는 곡률: 합성 데이터만 0.35, 반사, 가혹 합성 0.64, 실제 데이터만 0.78, 사람 운전 0.60" src="https://raw.githubusercontent.com/gawbi/gawbi/main/assets/track-curvature-dark.svg" />
-</picture>
-</div>
-
-<br>
-
-<a name="hackathon"></a>
-
-### 12월 해커톤 수상작
-
-- **[Factory HUD](https://github.com/gawbi/rokid-factory-voice)** (Physical AI Hackathon Korea 2위, 개인전): Rokid 안경 음성으로 Agora 대화형 AI, MCP, ROS 2를 거쳐 Isaac Sim 가상 공장 로봇을 움직이는 관제 데모입니다. [시연 영상](https://www.youtube.com/watch?v=1l-4XGiMBTY), [요약 영상(72초)](https://youtu.be/sJFBdUTT2vU)
-- **[큐웬 로봇](https://github.com/gawbi/qwen-robot)** (Build with Qwen 해커톤 우수상): 규칙 문서 한 줄을 고치면 재학습 없이 행동이 바뀌는 돌봄 로봇팔입니다. 지시문 20개를 세 번 풀어 58/60, 약통을 잘못 옮기려 한 계획 8건은 모두 코드 검증에서 걸렸습니다(계획 단계의 결과이고 실물 성공률은 재지 않았습니다). 로봇 없이 모의 모드로 도는 테스트 90개를 CI가 돌립니다. [시연 영상](https://www.youtube.com/watch?v=lP3iSZy_QkQ), [요약 영상(67초)](https://youtu.be/wo8Mqb1pdJQ)
-- **[로보캐스트](https://github.com/gawbi/robocast)** (차세대통신 x 융합 창업 아이디어 경진대회 AWS 특별상, 팀장): 기지국이 0.3~1초 뒤의 지연과 끊김을 예보해 로봇이 미리 대비하게 하는 통신 예보입니다. 2초 끊김 시뮬레이션에서 예보를 받으면 성공률이 76.9%에서 98.2%로 올랐습니다(조건당 3,072회). 실제 로봇과 실제 통신망에서는 재지 않았습니다. [요약 영상(72초)](https://youtu.be/i_Rzb7Ia3CI)
-
-<br>
-
-<a name="haegeum"></a>
-
-### UAV, UGV 센서 변조 탐지 ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
-
-[haegeum-addon](https://github.com/gawbi/haegeum-addon), DAH 2026 국방 AI 해커톤, 팀 해금의 방어 모듈과 공격 시뮬레이션 부분
-
-UAV, UGV 센서가 조작됐는지 VAE 재구성 오차로 잡는 ROS2 모듈입니다. 공격을 만드는 에이전트(Red Agent)를 따로 짜서 검증했고, 추론은 [CPU 스레드 1개, batch=1](https://github.com/gawbi/haegeum-addon/blob/main/benchmarks/README.md)에서 p99 0.119ms(UAV), 0.041ms(UGV)였습니다.
-
-- UAV 모델에 학습에 없던 공격을 넣어 보니 GPS 동결과 재전송은 GPS와 IMU의 잔차로 모두 잡았지만, 전체 센서 동결은 하나도 못 잡았습니다(Recall 0). 20행이 똑같으면 복원이 가장 쉬워 점수가 정상보다 낮아지는, 단방향 임계값 규칙의 사각지대입니다.
-- MuJoCo에서 UGV를 몰며 GPS 위치를 속여 보니 기존 피처 10개로는 거의 못 잡았고, GPS 위치와 휠 오도메트리의 잔차 2개를 더하자 드리프트와 동결은 모두 잡혔습니다. 고정 편향 4 m는 Recall 0.73에 그쳤고, 평지와 시드 하나 조건입니다.
-- 예전에 보고하던 Recall 0.714는 모델이 놓친 것이 아니라, 공격이 들어가지 않은 윈도우까지 양성으로 센 라벨 탓이었습니다(미탐 707건 중 693건). 처음 적은 원인 설명이 틀려서 정정한 평가를 따로 적었습니다. 모두 합성 데이터와 시뮬레이션이라 실제 기체에서 같은 숫자가 나온다고는 말하지 않습니다.
+상자에 층층이 쌓인 로터를 FANUC M-20iD/25가 손목 카메라로 찾아 집어 옮기는 셀을 Isaac Sim 6.2로 만들었습니다. 깊이 영상 한 장에서 학습 없이 CAD 윗면 모양에 맞춰 로터의 6D 자세를 찾고, 한 단을 다 비우면 그리퍼를 바꿔 달아 빈 상자를 옮겨 쌓습니다. 상자를 3단, 6단, 9단으로 쌓아 비운 시뮬레이션에서 집기 시도 71번, 142번, 214번이 모두 성공했습니다. 실물로 검증하지 않았고, 카메라 잡음의 숫자는 사양서와 구조광 원리에서 온 가정입니다.
+Lite6 쪽은 받은 빈피킹 시뮬레이션을 Isaac Sim 6.2로 옮겨 MoveIt 2와 연결한 것입니다. 목표 자세 두 개에서 MoveIt 실행 결과의 TCP 오차가 0.40 mm와 0.60 mm였고, 실물 로봇과는 연결하지 않았습니다.
 
 <br>
 
@@ -136,7 +156,7 @@ UAV, UGV 센서가 조작됐는지 VAE 재구성 오차로 잡는 ROS2 모듈입
 
 [robotics-rl-study](https://github.com/gawbi/robotics-rl-study)
 
-PPO를 직접 짜서 CartPole로 확인한 뒤, Isaac Lab에서 Unitree G1의 평지 보행을 학습했습니다(4,096개 환경, 1,500 iteration, 약 27분).
+PPO는 PyTorch로 직접 구현해 CartPole로 확인했고, Unitree G1의 평지 보행은 Isaac Lab에서 RSL-RL PPO로 학습했습니다(4,096개 환경, 1,500 iteration, 약 27분).
 발을 들어 올리는 보상(`feet_air_time`) 하나만 끄고 다시 학습해 보니, 넘어지는 비율과 명령 추종은 거의 같았고 발 미끄러짐 벌점만 32% 커졌습니다.
 시드 하나로 본 결과라 아직 확정하지 않았습니다.
 
@@ -155,6 +175,20 @@ PPO를 직접 짜서 CartPole로 확인한 뒤, Isaac Lab에서 Unitree G1의 �
 실물 제작과 부기용 정책 학습은 다음 학기에 합니다. 학교 캐릭터를 쓰는 프로젝트라 저장소는 비공개입니다(캐릭터, 로고 © 한성대학교).
 
 <br clear="right">
+
+<br>
+
+<a name="haegeum"></a>
+
+### UAV, UGV 센서 변조 탐지 ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square)
+
+[haegeum-addon](https://github.com/gawbi/haegeum-addon), 두 번째 분야(방산), DAH 2026 국방 AI 해커톤, 팀 해금의 방어 모듈과 공격 시뮬레이션 부분
+
+UAV, UGV 센서가 조작됐는지 VAE 재구성 오차로 잡는 ROS2 모듈입니다. 공격을 만드는 에이전트(Red Agent)를 따로 짜서 검증했고, 추론은 [CPU 스레드 1개, batch=1](https://github.com/gawbi/haegeum-addon/blob/main/benchmarks/README.md)에서 p99 0.119ms(UAV), 0.041ms(UGV)였습니다.
+
+- UAV 모델에 학습에 없던 공격을 넣어 보니 GPS 동결과 재전송은 GPS와 IMU의 잔차로 모두 잡았지만, 전체 센서 동결은 하나도 못 잡았습니다(Recall 0). 20행이 똑같으면 복원이 가장 쉬워 점수가 정상보다 낮아지는, 단방향 임계값 규칙의 사각지대입니다.
+- MuJoCo에서 UGV를 몰며 GPS 위치를 속여 보니 기존 피처 10개로는 거의 못 잡았고, GPS 위치와 휠 오도메트리의 잔차 2개를 더하자 드리프트와 동결은 모두 잡혔습니다. 고정 편향 4 m는 Recall 0.73에 그쳤고, 평지와 시드 하나 조건입니다.
+- 예전에 보고하던 Recall 0.714는 모델이 놓친 것이 아니라, 공격이 들어가지 않은 윈도우까지 양성으로 센 라벨 탓이었습니다(미탐 707건 중 693건). 처음 적은 원인 설명이 틀려서 정정한 평가를 따로 적었습니다. 모두 합성 데이터와 시뮬레이션이라 실제 기체에서 같은 숫자가 나온다고는 말하지 않습니다.
 
 <br>
 
@@ -217,7 +251,44 @@ Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 
 
 <br>
 
-### 사용하는 도구
+<a name="awards"></a>
+
+## 수상과 경력
+
+- 2026.11 동남권 멀티도메인 모빌리티 비즈니스 해커톤 **본선 우수상**(부산테크노파크원장상, 107팀 중 공동 2위), [PlugBot](#plugbot), 4인 팀 팀장
+- 2026.12 광운대학교 매치업 심화과정 경진대회(주최 교육부, 국가평생교육진흥원) **포스터 부문 최우수상, 실무보고서 부문 우수상**, [카메라 자율주행](#track), 팀 과제, [수상 사진](https://github.com/gawbi/gawbi/blob/main/assets/matchup-award.jpg)
+- 2026.12 [Physical AI Hackathon Korea](https://luma.com/wjdcuwk4) (Agora × Rokid) **2위**, 최대 4인 팀전에 1인 출전, [Factory HUD](#hackathon)
+- 2026.12 Build with Qwen: AutoRAG Hackathon 아이디어 트랙 **우수상**(400명 중 최종 3위), [큐웬 로봇](#hackathon)
+- 2026.12 [Ralphthon Physical](https://ralphthon.org/physical/t/61f165768082) (Team Attention) Track 1 (Codex × Robot Arm) **3위**, [WABBIT](#hackathon), 3인 팀
+- 2026.12 차세대통신 x 융합 창업 아이디어 경진대회 **AWS 특별상**(66개교 131팀 참가), [로보캐스트](#hackathon), 4인 팀 도플러 팀장
+- 2026.11\~12 **인턴** 퓨처렉스 AI연구소(6주), 화낙(FANUC) 로봇 빈피킹을 목표로, 카메라로 잰 부품 위치를 Isaac Sim에 옮겨 집기 시뮬레이션(실물 로봇 연동 전). [빈피킹 셀 시뮬레이션](#binpicking)
+
+<br>
+
+## 일하는 방식
+
+AI 네이티브 인재가 로봇으로 현장 문제를 풉니다. 시간의 한계는 AI로 돌파하고, 기술의 한계는 직접 들이받아 뚫어냅니다.
+
+- 코드는 AI 코딩 에이전트와 같이 짭니다. 무엇을 만들지, 실험을 어떻게 할지, 무엇을 성공으로 칠지는 제가 정하고 하드웨어 디버깅도 직접 합니다. PlugBot은 이렇게 해서 실물 학습, 디지털 트윈, 시뮬레이션 연구, 큰 팔 원격조종 시각화까지 11일 동안 만들었습니다.
+- '로컬 미니멈(Local Minimum)에 빠진 건 아닌지', '보상 해킹(Reward Hacking)이 발생한 건 아닌지' AI의 결과물을 누구보다 날카롭게 의심합니다. 에이전트가 내놓은 숫자와 해석은 기록 파일과 대조해 틀린 것을 버립니다. 예를 들어 "Isaac Sim에서 따라가기가 100%인 건 충돌을 실패로 세지 않아서"라는 설명은, 충돌을 실패로 세도 100%가 나와서 버렸습니다.
+- 숫자마다 실물인지 시뮬레이션인지, 몇 번 해서 나온 값인지, 어디까지 확인했는지를 같이 적습니다. 기록에 없는 시도는 세지 않습니다.
+- 처음 판단이 틀렸으면 고친 기록을 남깁니다. 자율주행의 "세 모델 모두 절반만 꺾는다"와 센서 변조 탐지의 Recall 0.714가 그렇게 정정한 것입니다.
+- 결과는 다시 돌려 볼 수 있게 둡니다. PlugBot의 MuJoCo 결과표와 큐웬 로봇의 테스트 90개는 푸시할 때마다 CI가 다시 돌립니다.
+
+<br>
+
+## 아직 못 한 것
+
+- PlugBot의 실물 시험은 배 위에 올린 모형 흔들림 갑판에서 했고 실제 선박 소켓이 아닙니다. 조건마다 20~27번이라 성공률의 아래쪽 한계를 보여 줄 뿐 신뢰성을 증명하지는 못합니다. 대회 뒤에는 손목 카메라 선이 망가져 새 실물 측정이 없습니다.
+- 소켓 움직임 예측은 MuJoCo에서만 효과를 봤고 Isaac Sim에서는 재현되지 않았습니다. 실물 정책에는 붙이지 않았습니다.
+- 실물로 다룬 팔은 SO-101과 reBot 같은 작은 팔입니다. FANUC, UR, Lite6는 여기 적은 범위에서 모두 시뮬레이션입니다.
+- 자율주행에서 반사와 가혹 조건을 넣어 다시 학습한 모델(A5b)만으로 달린 실차 시험은 없고, 시뮬레이터의 가혹 조건 전체는 아직 통과하지 못합니다.
+- 용접 팔의 영상 변형 재학습은 오프라인 검증까지 했고, 실물에서 좋아지는지는 비교하지 못했습니다.
+- 큐웬 로봇과 WABBIT은 실물 성공률을 말할 만큼 반복하지 못했습니다.
+
+<br>
+
+## 사용하는 도구
 
 <p>
 <img src="https://img.shields.io/badge/Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
