@@ -19,7 +19,7 @@
 | **로봇 학습** | [PlugBot](#plugbot): SO-101 팔이 흔들리는 갑판에서 실물로 꽂기. 사람 시범으로 배워 20/20, 시뮬레이터 화면만으로 배워 19/20 (시도마다 판정 파일, 95% 하한 84%, 76%) | ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
 | **용접 로봇** | [레이저 가상용접 팔](#weldbot): 제 몫은 레이저 홀더 설계(출력해 실물 시험), ACT 영상 변형 재학습(오프라인 검증, 실물 비교 전)<br><sub>팀 과제, IRC 2026 본선 진출</sub> | ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) |
 | **Sim-to-Real** | [카메라 자율주행](#track) (팀 과제): 시뮬레이터 10/10 완주 모델이 실차 커브 4곳에서 모두 이탈. 원인을 반사, 바퀴 회전(효율 0.43), 곡률(0.35 → 0.64, 사람 운전 0.60)로 하나씩 측정. 고친 모델은 실차 미시험 | ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) ![REAL](https://img.shields.io/badge/REAL-F0883E?style=flat-square) |
-| **방산, 감시 AI**<br><sub>두 번째 분야</sub> | [대드론 감시 비전](#private) (데이터셋 평가), [UAV, UGV 센서 변조 탐지](#haegeum) (합성 데이터) | ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) |
+| **방산, 감시 AI**<br><sub>두 번째 분야</sub> | [대드론 감시 비전](https://github.com/gawbi/cuas-vision) (데이터셋 평가), [UAV, UGV 센서 변조 탐지](#haegeum) (합성 데이터) | ![DATASET](https://img.shields.io/badge/DATASET-A371F7?style=flat-square) ![SIM](https://img.shields.io/badge/SIM-58A6FF?style=flat-square) |
 
 시간의 한계는 AI로 돌파하고, 기술의 한계는 직접 들이받아 뚫어냅니다.
 
@@ -174,6 +174,9 @@ PPO를 직접 짜서 CartPole로 확인한 뒤, Isaac Lab에서 Unitree G1의 �
 **[Isaac Sim 공장과 용접 시뮬레이션](https://github.com/gawbi/fanuc-factory-line)**
 FANUC 로봇으로 가공, 용접, 빈피킹, 출하까지 이어지는 가상 공장 라인([fanuc-factory-line](https://github.com/gawbi/fanuc-factory-line))과, 용접 로봇을 네 가지 이동 베이스에 올려 본 시뮬레이션([weldsim](https://github.com/gawbi/weldsim))입니다. 둘 다 시뮬레이션이고 실물 로봇은 없습니다.
 
+**[대드론 감시 비전](https://github.com/gawbi/cuas-vision)** (시각지능학습 기말 프로젝트)
+공개 열화상과 가시광 650클립에서 드론, 새, 항공기, 헬기를 구분합니다. DINOv2에 LoRA를 붙여 균형정확도를 0.778에서 0.840으로 올렸고(시드 6개, 정답 궤적 기준), 실제 검출기가 만든 트랙에서는 아직 확인하지 않았습니다. 범위는 탐지, 식별, 추적까지이고 무기 조준이나 요격은 다루지 않습니다.
+
 **[SEOUL MICROFACTORY](https://gawbi.github.io/seoul-microfactory/)**
 Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 프로젝트의 소개 사이트입니다. 아직 기획 단계라 수치는 비워 뒀습니다.
 
@@ -189,7 +192,7 @@ Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 
 **[voice-deepfake-detection](https://github.com/gawbi/voice-deepfake-detection)**
 멜 스펙트로그램과 웨이블릿 스칼로그램을 두 채널로 넣은 ResNet-18입니다(해커톤). EER이 5.50%에서 3.80%로 내려갔지만 두 실험의 입력 길이와 배치가 달라서, 웨이블릿 덕분이라고는 쓰지 않았습니다.
 
-그 밖에 [MENDAI](https://github.com/gawbi/MENDAI)(운동화 손상 탐지, 팀), [robotics-roadmap](https://gawbi.github.io/robotics-roadmap/#/me)(로보틱스 공부 기록 사이트)가 있습니다.
+그 밖에 [MENDAI](https://github.com/gawbi/MENDAI)(운동화 손상 탐지, 팀), [robotics-roadmap](https://gawbi.github.io/robotics-roadmap/)(로보틱스 공부 기록 사이트)가 있습니다.
 
 </details>
 
@@ -202,7 +205,6 @@ Go2로 매장을 스캔하고 디지털 트윈에서 맞는 로봇을 고르는 
 코드를 아직 공개하지 않은 작업입니다.
 
 - **숙련 용접공 위빙 자동화** (산학 과제): 숙련공의 손기술을 로봇이 배워 재현하게 하는 과제입니다. 기업과의 과제라 내용은 공개하기 어렵습니다.
-- **대드론 감시 비전** (시각지능학습 기말 프로젝트): 공개 열화상과 가시광 650클립에서 드론, 새, 항공기, 헬기를 구분합니다. DINOv2에 LoRA를 붙여 균형정확도를 0.778에서 0.840으로 올렸고(시드 6개, 정답 궤적 기준), 실제 검출기가 만든 트랙에서는 아직 확인하지 않았습니다. 범위는 탐지, 식별, 추적까지이고 무기 조준이나 요격은 다루지 않습니다.
 
 <details>
 <summary>그 밖에 3건</summary>
